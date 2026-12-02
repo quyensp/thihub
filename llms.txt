@@ -1,0 +1,47 @@
+# THiHUB — Trung tâm Đổi mới sáng tạo tỉnh Thanh Hóa
+
+> Trung tâm Đổi mới sáng tạo tỉnh Thanh Hóa (THiHUB) kết nối và thúc đẩy hệ sinh thái khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số của tỉnh. Hoạt động theo mô hình công ty cổ phần; làm việc với cơ quan nhà nước, doanh nghiệp, viện, trường, nhà đầu tư và chuyên gia.
+
+English: Thanh Hoa Innovation Hub (THiHUB) connects and drives the science, technology, innovation and digital transformation ecosystem of Thanh Hoa province, Viet Nam. English pages are under https://dmst.vn/en/.
+
+## Dịch vụ
+
+- [Bốn trục cốt lõi](https://dmst.vn/truc-cot-loi.html): THiHUB tổ chức hoạt động theo 04 trục cốt lõi, phân định theo kết quả đầu ra và liên thông từ tri thức, công nghệ đến sản phẩm và thị trường; trong đó Đổi mới sáng tạo là trục trung tâm.
+- [Tư vấn dự án, đề án và chính sách](https://dmst.vn/tu-van.html): THiHUB cung cấp dịch vụ tư vấn xây dựng, triển khai và đánh giá các dự án, chương trình, đề án và chính sách trong lĩnh vực khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số.
+- [Nghiên cứu, phát triển và chuyển giao công nghệ](https://dmst.vn/nghien-cuu-chuyen-giao.html): THiHUB tổ chức nghiên cứu ứng dụng, phát triển, chuyển giao và thương mại hóa công nghệ; kết nối nhu cầu của doanh nghiệp với nguồn lực nghiên cứu từ viện, trường, nhà khoa học và các tổ chức công ngh
+- [Ươm tạo và hỗ trợ khởi nghiệp, đổi mới sáng tạo](https://dmst.vn/uom-tao.html): THiHUB hỗ trợ cá nhân, nhóm nghiên cứu, dự án và doanh nghiệp khởi nghiệp phát triển ý tưởng, sản phẩm, công nghệ, mô hình kinh doanh và thị trường; đồng thời kết nối, phát triển hệ sinh thái khởi ngh
+- [Giải pháp chuyển đổi số và dịch vụ công nghệ thông tin](https://dmst.vn/chuyen-doi-so.html): THiHUB cung cấp giải pháp chuyển đổi số, phần mềm, dữ liệu và dịch vụ công nghệ thông tin cho cơ quan nhà nước, doanh nghiệp, hợp tác xã và các tổ chức. Dịch vụ được triển khai theo dự án hoặc gói hỗ 
+- [Đào tạo, cố vấn và nâng cao năng lực](https://dmst.vn/dao-tao-co-van.html): THiHUB tổ chức đào tạo, tập huấn, bồi dưỡng và cố vấn nhằm nâng cao kiến thức, kỹ năng và năng lực ứng dụng khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số cho cơ quan, doanh nghiệp, viện, trườ
+- [Gửi bài toán](https://dmst.vn/gui-bai-toan.html): gửi vấn đề cần giải quyết để Trung tâm kết nối chuyên gia và giải pháp.
+
+## Sản phẩm
+
+- [Nền tảng số](https://dmst.vn/nen-tang-so.html): 10 nền tảng số theo lĩnh vực.
+- [Phần mềm ứng dụng](https://dmst.vn/phan-mem-ung-dung.html): 66 phần mềm ứng dụng, lọc theo lĩnh vực.
+- [Giải pháp theo yêu cầu](https://dmst.vn/giai-phap-theo-yeu-cau.html)
+- [XVP — Bộ phần mềm văn phòng tiếng Việt (Xvb · XO)](https://dmst.vn/pm-63.html): Giúp cán bộ, nhân viên văn phòng soạn công văn, báo cáo và xử lý số liệu ngay trong giao diện tiếng Việt.
+- [XCAD — Phần mềm CAD 2D thuần Việt](https://dmst.vn/pm-64.html): Giúp kỹ sư và đơn vị thiết kế vẽ, chỉnh sửa, chú thích và in bản vẽ 2D với bản quyền hợp lệ.
+- [DNSO — Số hóa điều hành doanh nghiệp](https://dmst.vn/pm-65.html): Giúp lãnh đạo giao việc, duyệt và ký số từ xa; nhân viên biết việc, biết hạn; văn thư bớt giấy tờ.
+- [DTNS — Đào tạo nội bộ có AI](https://dmst.vn/pm-66.html): Giúp bộ phận nhân sự biến tài liệu có sẵn thành bài giảng, bài kiểm tra; nhân viên mới học đúng lộ trình.
+
+## Tin tức mới
+
+- [Trái Tim Thanh Hóa lọt Top 30 Data for Life 2026: Dấu ấn phối hợp của THiHUB và các đơn vị](https://dmst.vn/tin-13.html): 30/11/2026
+- [THiHUB giới thiệu và tài trợ các sản phẩm phần mềm cho Trường Đại học Hồng Đức, các trường cao đẳng và doanh nghiệp trên địa bàn tỉnh Thanh Hóa.](https://dmst.vn/tin-12.html): 25/11/2026
+- [THiHUB tham dự giao ban doanh nghiệp quý III/2026: Đồng hành cùng chuyển đổi số và đổi mới sáng tạo](https://dmst.vn/tin-11.html): 03/10/2026
+- [THiHUB THAM DỰ HỘI THẢO “KHỞI NGHIỆP ĐỔI MỚI SÁNG TẠO TRONG GIÁO DỤC ĐẠI HỌC” TẠI HUẾ](https://dmst.vn/tin-10.html): 02/10/2026
+- [THiHUB chính thức đi vào hoạt động, trở thành đầu mối đổi mới sáng tạo của tỉnh](https://dmst.vn/tin-09.html): 28/09/2026
+- [Ký kết hợp tác với đối tác trong lĩnh vực kinh tế biển – logistics](https://dmst.vn/tin-08.html): 26/09/2026
+
+## Giới thiệu và liên hệ
+
+- [Giới thiệu](https://dmst.vn/gioi-thieu.html)
+- [Cơ cấu tổ chức](https://dmst.vn/co-cau-to-chuc.html)
+- [Liên hệ](https://dmst.vn/lien-he.html)
+- Địa chỉ: 561-565 Quang Trung, phường Hạc Thành, Thanh Hóa, Việt Nam
+- Điện thoại: 0981.997.066 · Thư điện tử: thihub@dmst.vn
+
+## Optional
+
+- [English version](https://dmst.vn/en/index.html)
+- [Sơ đồ trang (sitemap)](https://dmst.vn/sitemap.xml)

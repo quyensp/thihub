@@ -1,0 +1,248 @@
+/* =====================================================================
+   THiHUB template v21 · main.js (JavaScript thuần, không thư viện)
+   1 Ngày/Đêm, ngôn ngữ      2 Menu: sub menu, hamburger, đánh dấu trang đang xem
+   3 Nút lên đầu trang       4 Sơ đồ hệ sinh thái + nền lưới động (chỉ Trang chủ)
+   5 Bộ lọc + tìm kiếm       6 Biểu mẫu DEMO (chỉ kiểm tra, KHÔNG gửi)   7 Sao chép liên kết
+   ===================================================================== */
+(function(){
+  'use strict';
+  var each = function(list, fn){ Array.prototype.forEach.call(list, fn); };
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var site = document.getElementById('site');
+
+  /* 1. Ngày/Đêm — giữ khóa lưu của v12 để người dùng không mất lựa chọn */
+  var KEY = 'thihub-pa2-mode';
+  var modeBtn = document.getElementById('mode-btn'), modeUse = document.getElementById('mode-use'), modeLabel = document.getElementById('mode-label');
+  var onMode = [];
+  function applyMode(m){
+    site.dataset.mode = m;
+    document.body.style.background = m === 'night' ? '#070F1F' : '#F4F8FB';
+    if (modeUse) modeUse.setAttribute('href', m === 'night' ? '#i-sun' : '#i-moon');
+    if (modeLabel) modeLabel.textContent = m === 'night' ? 'Ngày' : 'Đêm';
+    onMode.forEach(function(f){ f(); });
+  }
+  if (modeBtn) modeBtn.addEventListener('click', function(){
+    var m = site.dataset.mode === 'night' ? 'day' : 'night';
+    applyMode(m);
+    try { localStorage.setItem(KEY, m); } catch(e) {}
+  });
+  /* Nút ngôn ngữ: chuyển tới trang tương ứng. Trang không có cặp khai báo ở <body data-alt>. Dev gán phía máy chủ. */
+  var langBtn = document.getElementById('lang-btn');
+  if (langBtn) {
+    var here = location.pathname.split('/').pop() || 'index.html';
+    langBtn.href = document.body.getAttribute('data-alt') || (document.documentElement.lang === 'en' ? '../' + here : 'en/' + here);
+  }
+
+  /* 2. Menu */
+  var menu = document.getElementById('menu'), burger = document.getElementById('burger');
+  var subs = document.querySelectorAll('nav.menu .ni.has-sub');
+  function closeSubs(except){
+    each(subs, function(li){
+      if (li === except) return;
+      li.classList.remove('is-open');
+      var b = li.querySelector('.nt'); if (b) b.setAttribute('aria-expanded', 'false');
+    });
+  }
+  each(subs, function(li){
+    var b = li.querySelector('.nt');
+    b.addEventListener('click', function(){
+      var o = !li.classList.contains('is-open');
+      closeSubs(li);
+      li.classList.toggle('is-open', o);
+      b.setAttribute('aria-expanded', o ? 'true' : 'false');
+    });
+  });
+  if (burger) burger.addEventListener('click', function(){
+    var o = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', o ? 'true' : 'false');
+    burger.setAttribute('aria-label', o ? 'Đóng menu' : 'Mở menu');
+  });
+  document.addEventListener('click', function(e){
+    if (!e.target.closest('nav.menu') && !e.target.closest('#burger')) {
+      closeSubs();
+      if (menu && menu.classList.contains('open')) { menu.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Escape') return;
+    var openBtn = document.querySelector('nav.menu .ni.is-open > .nt');
+    closeSubs();
+    if (openBtn) openBtn.focus();
+    if (document.activeElement && document.activeElement.closest && document.activeElement.closest('.dd')) document.activeElement.blur();
+  });
+  /* Trang đang xem: header + cột phụ. Trang chi tiết khai báo trang cha qua <body data-nav="tin-tuc.html">.
+     Dev dựng thật thì gán aria-current="page" và class is-active phía máy chủ theo URL. */
+  var file = (location.pathname.split('/').pop() || 'index.html');
+  var cur = document.body.getAttribute('data-nav') || file;
+  each(document.querySelectorAll('nav.menu .dd a, .side-nav a'), function(a){
+    if (a.getAttribute('href') === cur) {
+      a.setAttribute('aria-current', 'page');
+      var li = a.closest('.ni'); if (li) li.classList.add('is-active');
+    }
+  });
+
+  /* 3. Nút lên đầu trang (v12) */
+  var tt = document.getElementById('totop');
+  if (tt) {
+    addEventListener('scroll', function(){ tt.classList.toggle('on', scrollY > 600); }, {passive:true});
+    tt.addEventListener('click', function(e){
+      e.preventDefault();
+      scrollTo({top:0, behavior: reduce ? 'auto' : 'smooth'});
+    });
+  }
+
+  /* 4. Sơ đồ hệ sinh thái + nền lưới động — mã v12, chỉ chạy khi trang có sơ đồ (Trang chủ).
+        Liên kết trong panel trỏ sang trang con thay cho neo của bản một trang. */
+  var orbit = document.querySelector('.orbit');
+  if (orbit) {
+    var DATA = {
+      st: {x:280, y:349, d:'down', t:'Startup — khởi nghiệp sáng tạo', l:['Ý tưởng và nhóm khởi nghiệp','Dự án đang ươm tạo','Doanh nghiệp khởi nghiệp sáng tạo','Doanh nghiệp đang tăng trưởng'], a:'Tìm hiểu chương trình ươm tạo →', h:'uom-tao.html'},
+      dn: {x:149, y:149, d:'down', t:'Nhà doanh nghiệp', l:['Doanh nghiệp nhỏ và vừa','Hợp tác xã','Doanh nghiệp lớn đồng hành','Doanh nghiệp khoa học và công nghệ'], a:'Gửi bài toán cho Trung tâm →', h:'gui-bai-toan.html'},
+      tt: {x:411, y:411, d:'up', t:'Nhà đầu tư thiên thần', l:['Nhà đầu tư cá nhân','Mạng lưới nhà đầu tư thiên thần']},
+      qm: {x:280, y:465, d:'up', t:'Quỹ đầu tư mạo hiểm', l:['Quỹ đầu tư mạo hiểm','Quỹ đầu tư khởi nghiệp sáng tạo','Ngân hàng, tổ chức tài chính']},
+      ht: {x:149, y:411, d:'up', t:'Tổ chức hỗ trợ', l:['Vườn ươm','Tổ chức thúc đẩy kinh doanh','Đơn vị tư vấn pháp lý và sở hữu trí tuệ','Đơn vị kế toán, kiểm toán']},
+      qt: {x:95, y:280, d:'right', t:'Tổ chức quốc tế', l:['Đại sứ quán','Cơ quan xúc tiến','Đối tác phát triển','Tổ chức quốc tế'], a:'Hợp tác quốc tế →', h:'doi-tac.html'},
+      vt: {x:411, y:149, d:'down', t:'Viện/Trường Đại học', l:['Viện nghiên cứu','Trường Đại học','Trung tâm nghiên cứu và phát triển']},
+      nn: {x:280, y:95, d:'down', t:'Nhà nước', l:['UBND tỉnh','Sở, ban, ngành','Chính quyền địa phương'], a:'Cơ sở hình thành →', h:'co-so-hinh-thanh.html'},
+      cg: {x:465, y:280, d:'left', t:'Chuyên gia và cố vấn', l:['Chuyên gia trong nước và quốc tế','Nhà khoa học','Cố vấn khởi nghiệp'], a:'Mạng lưới chuyên gia →', h:'chuyen-gia.html'}
+    };
+    var panel = document.getElementById('panel'), pt = document.getElementById('panel-t'), pl = document.getElementById('panel-l'), pa = document.getElementById('panel-a');
+    var BOX_W = 186, BOX_H = 42, GAP = 12, EDGE = 6, VB = 560, openKey = null;
+    var place = function(d){
+      var w = orbit.clientWidth, h = orbit.clientHeight, s = w / VB;
+      var nx = d.x * s, ny = d.y * s, hw = (BOX_W / 2) * s, hh = (BOX_H / 2) * s;
+      var pw = panel.offsetWidth, ph = panel.offsetHeight, L, T;
+      if (d.d === 'down')      { L = nx - pw / 2;        T = ny + hh + GAP; }
+      else if (d.d === 'up')   { L = nx - pw / 2;        T = ny - hh - GAP - ph; }
+      else if (d.d === 'right'){ L = nx + hw + GAP;      T = ny - ph / 2; }
+      else                     { L = nx - hw - GAP - pw; T = ny - ph / 2; }
+      L = Math.max(EDGE, Math.min(L, w - pw - EDGE));
+      T = Math.max(EDGE, Math.min(T, h - ph - EDGE));
+      panel.style.left = Math.round(L) + 'px';
+      panel.style.top  = Math.round(T) + 'px';
+    };
+    var openP = function(k){
+      var d = DATA[k]; if (!d) return;
+      openKey = k; pt.textContent = d.t; pl.innerHTML = '';
+      d.l.forEach(function(x){ var li = document.createElement('li'); li.textContent = x; pl.appendChild(li); });
+      if (d.a) { pa.textContent = d.a; pa.setAttribute('href', d.h); pa.style.display = 'inline-block'; } else { pa.style.display = 'none'; }
+      panel.classList.add('on'); place(d);
+    };
+    var closeP = function(){ panel.classList.remove('on'); openKey = null; };
+    each(orbit.querySelectorAll('.nd'), function(g){
+      g.addEventListener('click', function(e){ e.stopPropagation(); openP(g.getAttribute('data-k')); });
+      g.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); openP(g.getAttribute('data-k')); } });
+    });
+    document.getElementById('panel-x').addEventListener('click', function(e){ e.stopPropagation(); closeP(); });
+    document.addEventListener('click', function(e){ if (!panel.contains(e.target)) closeP(); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeP(); });
+    window.addEventListener('resize', function(){ if (openKey) place(DATA[openKey]); });
+  }
+  var cv = document.getElementById('net');
+  if (cv) {
+    var ctx = cv.getContext('2d'), pts = [], W = 0, H = 0, nodeCol = '#3FC7DE', edgeCol = 'rgba(63,199,222,.16)';
+    var draw = function(){
+      ctx.clearRect(0,0,W,H);
+      for (var i = 0; i < pts.length; i++){
+        var p = pts[i];
+        for (var j = i+1; j < pts.length; j++){
+          var q = pts[j], dx = p.x-q.x, dy = p.y-q.y;
+          if (dx*dx+dy*dy < 15000){ ctx.strokeStyle = edgeCol; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(p.x,p.y); ctx.lineTo(q.x,q.y); ctx.stroke(); }
+        }
+      }
+      ctx.fillStyle = nodeCol; ctx.globalAlpha = .55;
+      pts.forEach(function(p){ ctx.beginPath(); ctx.arc(p.x,p.y,1.6,0,Math.PI*2); ctx.fill(); });
+      ctx.globalAlpha = 1;
+    };
+    var readColors = function(){
+      var cs = getComputedStyle(site);
+      nodeCol = cs.getPropertyValue('--node').trim() || nodeCol;
+      edgeCol = cs.getPropertyValue('--edge').trim() || edgeCol;
+      if (reduce) draw();
+    };
+    var size = function(){
+      var r = cv.getBoundingClientRect(), d = window.devicePixelRatio || 1;
+      W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; ctx.setTransform(d,0,0,d,0,0);
+      var n = Math.min(70, Math.round(W * H / 16000)); pts = [];
+      for (var i = 0; i < n; i++) pts.push({x: Math.random()*W, y: Math.random()*H, vx: (Math.random()-.5)*.25, vy: (Math.random()-.5)*.25});
+    };
+    var tick = function(){
+      pts.forEach(function(p){ p.x += p.vx; p.y += p.vy; if (p.x<0||p.x>W) p.vx*=-1; if (p.y<0||p.y>H) p.vy*=-1; });
+      draw(); requestAnimationFrame(tick);
+    };
+    onMode.push(readColors);
+    size(); window.addEventListener('resize', function(){ size(); if (reduce) draw(); });
+    readColors();
+    if (reduce) draw(); else requestAnimationFrame(tick);
+  }
+  try { var saved = localStorage.getItem(KEY); if (saved === 'day' || saved === 'night') applyMode(saved); } catch(e) {}
+
+  /* 5. Bộ lọc + tìm kiếm (mẫu THVC): <div data-filter="id-danh-sach">; mỗi mục có data-cat="a b" */
+  each(document.querySelectorAll('[data-filter]'), function(f){
+    var list = document.getElementById(f.getAttribute('data-filter')); if (!list) return;
+    var items = list.querySelectorAll('[data-cat]'), chips = f.querySelectorAll('.fchip'), q = f.querySelector('input[type="search"]'), sel = f.querySelector('select[data-facet]');
+    var cnt = document.querySelector('[data-count="' + list.id + '"]'), empty = document.querySelector('[data-empty="' + list.id + '"]');
+    var pressed = f.querySelector('.fchip[aria-pressed="true"]'), cat = pressed ? pressed.getAttribute('data-value') : 'all';
+    var apply = function(){
+      var s = (q && q.value || '').trim().toLowerCase(), n = 0;
+      each(items, function(it){
+        var ok = (cat === 'all' || (' ' + it.getAttribute('data-cat') + ' ').indexOf(' ' + cat + ' ') > -1)
+              && (!sel || sel.value === 'all' || (' ' + (it.getAttribute('data-nt') || '') + ' ').indexOf(' ' + sel.value + ' ') > -1)
+              && (!s || it.textContent.toLowerCase().indexOf(s) > -1);
+        it.classList.toggle('hide', !ok); if (ok) n++;
+      });
+      if (cnt) cnt.textContent = n + ' kết quả';
+      if (empty) empty.classList.toggle('show', n === 0);
+    };
+    each(chips, function(b){ b.addEventListener('click', function(){
+      cat = b.getAttribute('data-value');
+      each(chips, function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      apply();
+    }); });
+    if (q) q.addEventListener('input', apply);
+    if (sel) sel.addEventListener('change', apply);
+    apply();
+  });
+
+  /* 6. Biểu mẫu DEMO: chỉ kiểm tra dữ liệu, KHÔNG gửi đi. Dev nối máy chủ, chống spam (ô .hp), lưu tệp. */
+  each(document.querySelectorAll('form[data-demo]'), function(form){
+    var ok = form.querySelector('.fmsg.ok'), bad = form.querySelector('.fmsg.bad');
+    var check = function(fld){
+      var inp = fld.querySelector('input, select, textarea'); if (!inp) return true;
+      var filled = inp.type === 'checkbox' ? inp.checked : (inp.type === 'file' ? inp.files.length > 0 : inp.value.trim() !== '');
+      var valid = filled && inp.checkValidity();
+      fld.classList.toggle('invalid', !valid);
+      inp.setAttribute('aria-invalid', valid ? 'false' : 'true');
+      return valid;
+    };
+    each(form.querySelectorAll('.fld[data-req]'), function(fld){
+      var inp = fld.querySelector('input, select, textarea');
+      inp.addEventListener('blur', function(){ check(fld); });
+      inp.addEventListener('change', function(){ if (fld.classList.contains('invalid')) check(fld); });
+    });
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var first = null;
+      each(form.querySelectorAll('.fld[data-req]'), function(fld){ if (!check(fld) && !first) first = fld; });
+      ok.classList.remove('show'); bad.classList.remove('show');
+      var box = first ? bad : ok;
+      box.classList.add('show');
+      box.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'center'});
+      if (!first) form.reset();
+    });
+  });
+
+  /* 8. Trang Liên hệ mở từ trang sản phẩm: ?sp=Tên sản phẩm -> điền sẵn nội dung */
+  try {
+    var spName = new URLSearchParams(location.search).get('sp'), msg = document.getElementById('f-message');
+    if (spName && msg && !msg.value) msg.value = 'Tôi quan tâm sản phẩm:' + ' ' + spName + '. ' + 'Đề nghị Trung tâm tư vấn và trình diễn.';
+  } catch(e) {}
+
+  /* 7. Sao chép liên kết bài viết */
+  each(document.querySelectorAll('[data-copy-link]'), function(b){
+    b.addEventListener('click', function(){
+      var done = function(){ b.textContent = 'Đã sao chép'; setTimeout(function(){ b.textContent = 'Sao chép liên kết'; }, 1800); };
+      if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(done, done); else done();
+    });
+  });
+})();
