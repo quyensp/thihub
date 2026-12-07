@@ -282,10 +282,6 @@
       <!-- ▼ TIN THEO CHỦ ĐỀ: khối chuyên mục, tin dẫn và các tin liên quan -->
       <section class="pg news-archive">
         <div class="container">
-          <header class="news-archive-head">
-            <h1>Tin tức &amp; sự kiện</h1>
-            <p>Cập nhật hoạt động, chương trình và câu chuyện đổi mới sáng tạo tại Thanh Hóa.</p>
-          </header>
           <nav class="news-topic-bar" aria-label="Chuyên mục tin tức">
             <a class="is-current" href="tin-tuc.html" aria-current="page">Tất cả tin</a>
             <a href="chu-de-doi-moi-sang-tao.html">Đổi mới sáng tạo</a>
@@ -582,8 +578,6 @@
       active.classList.add('is-expanded');
       document.querySelector('.news-front').hidden = true;
       document.querySelector('.news-topic-bar').hidden = true;
-      document.querySelector('.news-archive-head h1').textContent = active.querySelector('h2').textContent;
-      document.querySelector('.news-archive-head p').textContent = active.querySelector('.news-topic-section-head p').textContent;
       document.querySelector('.news-feed-heading').textContent = 'Tất cả tin trong chủ đề';
       requestAnimationFrame(() => active.scrollIntoView({ block: 'start' }));
     })();
