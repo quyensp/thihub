@@ -61,8 +61,51 @@
   var langBtn = document.getElementById('lang-btn');
   if (langBtn) {
     var here = location.pathname.split('/').pop() || 'index.html';
-    langBtn.href = document.body.getAttribute('data-alt') || (document.documentElement.lang === 'en' ? '../' + here : 'en/' + here);
+    var alternate = document.body.getAttribute('data-alt') || (document.documentElement.lang === 'en' ? '../' + here : 'en/' + here);
+    langBtn.href = alternate + location.search + location.hash;
+    try {
+      var pendingLanguageBack = JSON.parse(sessionStorage.getItem('thihub-language-back') || 'null');
+      if (pendingLanguageBack && location.href !== pendingLanguageBack.source && location.href !== pendingLanguageBack.destination) sessionStorage.removeItem('thihub-language-back');
+    } catch(e) {}
+    langBtn.addEventListener('click', function(){
+      var navTarget = document.body.getAttribute('data-nav');
+      var topicView = new URLSearchParams(location.search).has('chuyen-muc');
+      if (!navTarget && !topicView) return;
+      var translatedParent;
+      try {
+        if (topicView) {
+          var topicParent = new URL(location.href);
+          if (document.documentElement.lang === 'en') topicParent.pathname = topicParent.pathname.replace(/\/en(?=\/)/, '');
+          else if (!topicParent.pathname.startsWith('/en/')) topicParent.pathname = '/en' + topicParent.pathname;
+          topicParent.search = '';
+          topicParent.hash = '';
+          translatedParent = topicParent.href;
+        } else {
+          translatedParent = document.documentElement.lang === 'en' ? '../' + navTarget : 'en/' + navTarget;
+          var referrer = document.referrer ? new URL(document.referrer) : null;
+          if (referrer && referrer.origin === location.origin && referrer.pathname.endsWith('/' + navTarget)) {
+            var parentPath = referrer.pathname;
+            if (document.documentElement.lang === 'en') parentPath = parentPath.replace(/\/en(?=\/)/, '');
+            else if (!parentPath.startsWith('/en/')) parentPath = '/en' + parentPath;
+            translatedParent = parentPath + referrer.search + referrer.hash;
+          }
+        }
+        sessionStorage.setItem('thihub-language-back', JSON.stringify({ source: location.href, destination: new URL(langBtn.href, location.href).href, parent: new URL(translatedParent, location.href).href }));
+      } catch(e) {}
+    });
   }
+
+  window.addEventListener('pageshow', function(event){
+    var navigation = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    if (!event.persisted && (!navigation || navigation.type !== 'back_forward')) return;
+    try {
+      var pending = JSON.parse(sessionStorage.getItem('thihub-language-back') || 'null');
+      if (pending && pending.source === location.href && pending.parent) {
+        sessionStorage.removeItem('thihub-language-back');
+        location.replace(pending.parent);
+      }
+    } catch(e) {}
+  });
 
   /* 2. Menu */
   var menu = document.getElementById('menu'), burger = document.getElementById('burger');
