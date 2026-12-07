@@ -1,20 +1,23 @@
 <!doctype html>
 <html lang="vi">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trung tâm Đổi mới sáng tạo tỉnh Thanh Hóa · THiHUB</title>
-<meta name="description" content="Trung tâm Đổi mới sáng tạo tỉnh Thanh Hóa (THiHUB) kết nối sở, ngành, doanh nghiệp, viện, trường và nhà đầu tư để cùng giải quyết các bài toán phát triển.">
-<link rel="canonical" href="https://dmst.vn/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="THiHUB">
-<meta property="og:title" content="Trung tâm Đổi mới sáng tạo tỉnh Thanh Hóa · THiHUB">
-<meta property="og:description" content="Trung tâm Đổi mới sáng tạo tỉnh Thanh Hóa (THiHUB) kết nối sở, ngành, doanh nghiệp, viện, trường và nhà đầu tư để cùng giải quyết các bài toán phát triển.">
-<meta property="og:url" content="https://dmst.vn/">
-<meta property="og:image" content="https://dmst.vn/assets/img/logo-nen-sang.png">
-<meta property="og:locale" content="vi_VN">
-<meta name="twitter:card" content="summary">
-<script type="application/ld+json">{
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trung tâm Đổi mới sáng tạo tỉnh Thanh Hóa · THiHUB</title>
+  <meta name="description"
+    content="Trung tâm Đổi mới sáng tạo tỉnh Thanh Hóa (THiHUB) kết nối sở, ngành, doanh nghiệp, viện, trường và nhà đầu tư để cùng giải quyết các bài toán phát triển.">
+  <link rel="canonical" href="https://dmst.vn/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="THiHUB">
+  <meta property="og:title" content="Trung tâm Đổi mới sáng tạo tỉnh Thanh Hóa · THiHUB">
+  <meta property="og:description"
+    content="Trung tâm Đổi mới sáng tạo tỉnh Thanh Hóa (THiHUB) kết nối sở, ngành, doanh nghiệp, viện, trường và nhà đầu tư để cùng giải quyết các bài toán phát triển.">
+  <meta property="og:url" content="https://dmst.vn/">
+  <meta property="og:image" content="https://dmst.vn/assets/img/logo-nen-sang.png">
+  <meta property="og:locale" content="vi_VN">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
   {
@@ -62,217 +65,676 @@
   }
  ]
 }</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap">
-<link rel="stylesheet" href="assets/css/base.css">
-<link rel="stylesheet" href="assets/css/components.css">
-<link rel="alternate" hreflang="vi" href="https://dmst.vn/">
-<link rel="alternate" hreflang="en" href="https://dmst.vn/en/">
-<link rel="alternate" hreflang="x-default" href="https://dmst.vn/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&display=swap">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="alternate" hreflang="vi" href="https://dmst.vn/">
+  <link rel="alternate" hreflang="en" href="https://dmst.vn/en/">
+  <link rel="alternate" hreflang="x-default" href="https://dmst.vn/">
 </head>
+
 <body class="home">
 
-<!-- ▼ DÙNG CHUNG: ICONS · bản gốc: partials/icons.html — dev include, không sửa tay ở đây -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
-  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 7h14l-3-3M20 17H6l3 3"/></symbol>
-  <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-9M12 12c0-4-3-7-8-7 0 4 3 7 8 7zM12 12c0-3 2-6 7-6 0 3-2 6-7 6z"/></symbol>
-  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7.5 14h9"/></symbol>
-  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5.5"/></symbol>
-  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
-  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></symbol>
-  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></symbol>
-  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
-  <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M12 3c2.8 2.4 4.2 5.6 4.2 9L12 15.5 7.8 12c0-3.4 1.4-6.6 4.2-9z"/><circle cx="12" cy="9" r="1.8"/><path d="M9.2 15 7 19.5l3-1.4M14.8 15l2.2 4.5-3-1.4"/></symbol>
-  <symbol id="i-angel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m12 7.4 1.5 3.1 3.4.5-2.5 2.4.6 3.4-3-1.6-3 1.6.6-3.4-2.5-2.4 3.4-.5z"/></symbol>
-  <symbol id="i-fund" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v5c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6M4.5 11v5c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-5"/></symbol>
-  <symbol id="i-support" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.6"/><path d="m5.6 5.6 3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9"/></symbol>
-  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 8.6 12 4l10 4.6-10 4.6z"/><path d="M6.2 10.6V16c0 1.7 2.6 3 5.8 3s5.8-1.3 5.8-3v-5.4M22 8.6V14"/></symbol>
-  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol><symbol id="i-gov" viewBox="0 0 24 24"><path d="M12 2v3M12 5h5l-1.4 1.9L17 9h-5M6.5 21V9.5h11V21M3 21h18M10 21v-4.5h4V21"/></symbol>
-  <symbol id="i-expert" viewBox="0 0 24 24"><circle cx="9" cy="7.8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6 1.1 0 2.1.3 3 .8"/><path d="m17.8 11.8 1.2 2.4 2.6.4-1.9 1.8.4 2.6-2.3-1.2-2.3 1.2.4-2.6-1.9-1.8 2.6-.4z"/></symbol>
-  <symbol id="i-biz" viewBox="0 0 24 24"><path d="M3 21V7l6-3v17M9 21V9.5l6 3V21M15 21v-8l6 3v5M2 21h20M6 10v2M6 15v2M12 15v2"/></symbol>
-  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
-</svg>
-<!-- ▲ HẾT DÙNG CHUNG: ICONS -->
+  <!-- ▼ DÙNG CHUNG: ICONS · bản gốc: partials/icons.html — dev include, không sửa tay ở đây -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-chip" viewBox="0 0 24 24">
+      <rect x="6" y="6" width="12" height="12" rx="2" />
+      <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+    </symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24">
+      <path d="M4 7h14l-3-3M20 17H6l3 3" />
+    </symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24">
+      <path d="M12 21v-9M12 12c0-4-3-7-8-7 0 4 3 7 8 7zM12 12c0-3 2-6 7-6 0 3-2 6-7 6z" />
+    </symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24">
+      <path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3M7.5 14h9" />
+    </symbol>
+    <symbol id="i-people" viewBox="0 0 24 24">
+      <circle cx="9" cy="8" r="3" />
+      <circle cx="17" cy="9" r="2.5" />
+      <path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5.5" />
+    </symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24">
+      <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
+    </symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5" />
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24">
+      <path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z" />
+    </symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+    </symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24">
+      <path d="M12 3c2.8 2.4 4.2 5.6 4.2 9L12 15.5 7.8 12c0-3.4 1.4-6.6 4.2-9z" />
+      <circle cx="12" cy="9" r="1.8" />
+      <path d="M9.2 15 7 19.5l3-1.4M14.8 15l2.2 4.5-3-1.4" />
+    </symbol>
+    <symbol id="i-angel" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <path d="m12 7.4 1.5 3.1 3.4.5-2.5 2.4.6 3.4-3-1.6-3 1.6.6-3.4-2.5-2.4 3.4-.5z" />
+    </symbol>
+    <symbol id="i-fund" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="6" rx="7.5" ry="3" />
+      <path d="M4.5 6v5c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6M4.5 11v5c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-5" />
+    </symbol>
+    <symbol id="i-support" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <circle cx="12" cy="12" r="3.6" />
+      <path d="m5.6 5.6 3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9" />
+    </symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24">
+      <path d="M2 8.6 12 4l10 4.6-10 4.6z" />
+      <path d="M6.2 10.6V16c0 1.7 2.6 3 5.8 3s5.8-1.3 5.8-3v-5.4M22 8.6V14" />
+    </symbol>
+    <symbol id="i-up" viewBox="0 0 24 24">
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </symbol>
+    <symbol id="i-gov" viewBox="0 0 24 24">
+      <path d="M12 2v3M12 5h5l-1.4 1.9L17 9h-5M6.5 21V9.5h11V21M3 21h18M10 21v-4.5h4V21" />
+    </symbol>
+    <symbol id="i-expert" viewBox="0 0 24 24">
+      <circle cx="9" cy="7.8" r="3.2" />
+      <path d="M3 20c0-3.3 2.7-6 6-6 1.1 0 2.1.3 3 .8" />
+      <path d="m17.8 11.8 1.2 2.4 2.6.4-1.9 1.8.4 2.6-2.3-1.2-2.3 1.2.4-2.6-1.9-1.8 2.6-.4z" />
+    </symbol>
+    <symbol id="i-biz" viewBox="0 0 24 24">
+      <path d="M3 21V7l6-3v17M9 21V9.5l6 3V21M15 21v-8l6 3v5M2 21h20M6 10v2M6 15v2M12 15v2" />
+    </symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24">
+      <path d="M6 9l6 6 6-6" />
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24">
+      <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
+      <path d="M14 3v5h5M9 13h6M9 17h6" />
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" />
+      <circle cx="12" cy="9.5" r="2.5" />
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7v5l3 2" />
+    </symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="2" />
+      <path d="M3 10h18M8 3v4M16 3v4" />
+    </symbol>
+  </svg>
+  <!-- ▲ HẾT DÙNG CHUNG: ICONS -->
 
-<div class="site" id="site" data-mode="night">
-<script>try{var m=localStorage.getItem("thihub-pa2-mode");if(m==="day"||m==="night"){document.getElementById("site").dataset.mode=m;document.body.style.background=m==="night"?"#070F1F":"#F4F8FB"}}catch(e){}</script>
+  <div class="site" id="site" data-mode="night">
+    <script>try { var m = localStorage.getItem("thihub-pa2-mode"); if (m === "day" || m === "night") { document.getElementById("site").dataset.mode = m; document.body.style.background = m === "night" ? "#070F1F" : "#F4F8FB" } } catch (e) { }</script>
 
-<!-- ▼ DÙNG CHUNG: HEADER · bản gốc: partials/header.html — dev include, không sửa tay ở đây -->
-<a class="skip" href="#main">Bỏ qua tới nội dung chính</a>
-<header class="h"><div class="container">
-  <a class="lk" href="index.html" aria-label="Trung tâm Đổi mới sáng tạo tỉnh Thanh Hóa – Trang chủ"><img class="lg-l" src="assets/img/logo-nen-sang.png" alt="THiHUB"><img class="lg-d" src="assets/img/logo-nen-toi.png" alt="THiHUB"><span class="rule"></span><span class="tx"><span class="name"><span class="nb">Trung tâm Đổi mới sáng tạo</span> <span class="nb">tỉnh Thanh Hóa</span></span></span></a>
-  <nav class="menu" id="menu" aria-label="Menu chính"><ul>
-    <li class="ni has-sub"><button class="nt" type="button" aria-expanded="false" aria-controls="sm-1">Về THiHUB<svg class="ico" aria-hidden="true"><use href="#i-chev"/></svg></button>
-      <ul class="dd" id="sm-1"><li><a href="gioi-thieu.html">Giới thiệu</a></li><li><a href="co-so-hinh-thanh.html">Cơ sở hình thành</a></li><li><a href="nguon-luc-sang-lap.html">Nguồn lực sáng lập</a></li><li><a href="co-cau-to-chuc.html">Cơ cấu tổ chức</a></li></ul></li>
-    <li class="ni has-sub"><button class="nt" type="button" aria-expanded="false" aria-controls="sm-2">Dịch vụ<svg class="ico" aria-hidden="true"><use href="#i-chev"/></svg></button>
-      <ul class="dd two" id="sm-2"><li class="colw"><span class="ch">Dịch vụ</span><ul><li><a href="truc-cot-loi.html">Bốn trục cốt lõi</a></li><li><a href="tu-van.html">Tư vấn dự án, đề án, chính sách</a></li><li><a href="nghien-cuu-chuyen-giao.html">Nghiên cứu, phát triển và chuyển giao công nghệ</a></li><li><a href="uom-tao.html">Ươm tạo và hỗ trợ khởi nghiệp</a></li><li><a href="chuyen-doi-so.html">Chuyển đổi số và dịch vụ CNTT</a></li><li><a href="dao-tao-co-van.html">Đào tạo, cố vấn</a></li></ul></li><li class="colw"><span class="ch">Giải quyết bài toán</span><ul><li><a href="bai-toan.html">Từ bài toán đến giải pháp</a></li><li><a href="gui-bai-toan.html">Gửi bài toán</a></li></ul></li></ul></li>
-    <li class="ni has-sub"><button class="nt" type="button" aria-expanded="false" aria-controls="sm-3">Sản phẩm<svg class="ico" aria-hidden="true"><use href="#i-chev"/></svg></button>
-      <ul class="dd" id="sm-3"><li><a href="nen-tang-so.html">Nền tảng số</a></li><li><a href="phan-mem-ung-dung.html">Phần mềm ứng dụng</a></li><li><a href="giai-phap-theo-yeu-cau.html">Giải pháp theo yêu cầu</a></li></ul></li>
-    <li class="ni has-sub"><button class="nt" type="button" aria-expanded="false" aria-controls="sm-4">Hệ sinh thái<svg class="ico" aria-hidden="true"><use href="#i-chev"/></svg></button>
-      <ul class="dd" id="sm-4"><li><a href="mo-hinh-lien-ket.html">Mô hình liên kết</a></li><li><a href="khong-gian.html">Không gian đổi mới sáng tạo</a></li><li><a href="chuyen-gia.html">Mạng lưới chuyên gia</a></li><li><a href="doi-tac.html">Đối tác và hợp tác quốc tế</a></li></ul></li>
-    <li class="ni has-sub"><button class="nt" type="button" aria-expanded="false" aria-controls="sm-5">Hoạt động<svg class="ico" aria-hidden="true"><use href="#i-chev"/></svg></button>
-      <ul class="dd" id="sm-5"><li><a href="tin-tuc.html">Tin tức</a></li><li><a href="su-kien.html">Lịch sự kiện</a></li><li><a href="thong-cao-bao-chi.html">Thông cáo báo chí</a></li></ul></li>
-    <li class="ni has-sub"><button class="nt" type="button" aria-expanded="false" aria-controls="sm-6">Liên hệ<svg class="ico" aria-hidden="true"><use href="#i-chev"/></svg></button>
-      <ul class="dd" id="sm-6"><li><a href="lien-he.html">Thông tin liên hệ</a></li><li><a href="tuyen-dung.html">Tuyển dụng</a></li></ul></li>
-    <li class="m-cta"><a href="gui-bai-toan.html">Gửi bài toán</a></li>
-  </ul></nav>
-  <div class="tools">
-    <a class="pillbtn" id="lang-btn" href="en/index.html" hreflang="en" aria-label="English version"><svg class="ico" style="width:16px;height:16px"><use href="#i-globe"/></svg><span id="lang-label">EN</span></a>
-    <button class="pillbtn" type="button" id="mode-btn" aria-label="Chuyển chế độ Ngày/Đêm"><svg class="ico" style="width:16px;height:16px"><use id="mode-use" href="#i-sun"/></svg><span id="mode-label">Ngày</span></button>
-    <button class="pillbtn burger" type="button" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Mở menu">☰</button>
-    <a class="cta" href="gui-bai-toan.html">Kết nối với THiHUB</a>
-  </div>
-</div></header>
-<!-- ▲ HẾT DÙNG CHUNG: HEADER -->
-
-<main id="main">
-<!-- ▼ KHỐI TRANG CHỦ 1: HERO + SƠ ĐỒ HỆ SINH THÁI · BẬT (khối chính, không tắt) · ADMIN: câu dẫn, bốn vai; danh sách trong panel sửa ở main.js mục 4 -->
-<section class="hero">
-  <canvas id="net" aria-hidden="true"></canvas>
-  <div class="container">
-    <div>
-      
-      <h1 class="sr">Kết nối để cùng giải quyết <span>những bài toán lớn</span></h1>
-      
-      
-      <div class="nlist hero-nlist hn-few"><span class="m">Tin mới nhất</span><div class="nscroll" tabindex="0" role="region" aria-label="Danh sách tin mới nhất, cuộn để xem thêm"><a class="nrow" href="tin-13.html"><span class="th ph-city"><span class="phm sm"></span></span><span><h4>Trái Tim Thanh Hóa lọt Top 30 Data for Life 2026: Dấu ấn phối hợp của THiHUB và các đơn vị</h4><p class="ex">Làm thế nào để từng giọt máu đến đúng người, đúng lúc? Từ bài toán cấp thiết trong cấp cứu và điều trị, đội thi Trái Tim Thanh Hóa mang đến Data for Life 2026 giải pháp kết nối dữ liệu, điều phối nguồn máu và vận chuyển bằng thiết bị bay không người lái — qua đó ghi tên vào Top 30 của cuộc thi.</p><small>Sự kiện · 30/11/2026</small></span></a><a class="nrow" href="tin-12.html"><span class="th ph-port"><span class="phm sm"></span></span><span><h4>THiHUB giới thiệu và tài trợ các sản phẩm phần mềm cho Trường Đại học Hồng Đức, các trường cao đẳng và doanh nghiệp trên địa bàn tỉnh Thanh Hóa.</h4><p class="ex">Một học phần được bổ sung công cụ thực hành, một doanh nghiệp tìm được phần mềm phù hợp, một sản phẩm Việt được hoàn thiện từ góp ý của người dùng — đó là những kết quả thiết thực mà THiHUB hướng tới thông qua Hội nghị giới thiệu và tài trợ các sản phẩm phần mềm diễn ra chiều 25/11/2026 tại Trường Đại học Hồng Đức.</p><small>Tin THiHUB · 25/11/2026</small></span></a><a class="nrow" href="tin-11.html"><span class="th ph-space"><span class="phm sm"></span></span><span><h4>THiHUB tham dự giao ban doanh nghiệp quý III/2026: Đồng hành cùng chuyển đổi số và đổi mới sáng tạo</h4><p class="ex">Ngày 01/10/2026, Công ty Cổ phần Trung tâm Đổi mới Sáng tạo tỉnh Thanh Hóa (THiHUB) tham dự Hội nghị giao ban quý III năm 2026 với cộng đồng doanh nghiệp tỉnh Thanh Hóa, đóng góp tham luận về giải pháp hỗ trợ doanh nghiệp nhỏ và vừa trong chuyển đổi số và hỗ trợ doanh nghiệp khởi nghiệp, đổi mới sáng tạo.</p><small>Sự kiện · 03/10/2026</small></span></a><a class="nrow" href="tin-10.html"><span class="th ph-field"><span class="phm sm"></span></span><span><h4>THiHUB THAM DỰ HỘI THẢO “KHỞI NGHIỆP ĐỔI MỚI SÁNG TẠO TRONG GIÁO DỤC ĐẠI HỌC” TẠI HUẾ</h4><p class="ex">Trong hai ngày 17 – 18/9, Ban Lãnh đạo THiHUB đã tham dự Hội thảo “Khởi nghiệp đổi mới sáng tạo trong giáo dục đại học” tại Đại học Huế.</p><small>Sự kiện · 02/10/2026</small></span></a></div><a class="more" href="tin-tuc-tat-ca.html">Xem tất cả tin tức →</a></div>
-    </div>
-
-    <div class="eco">
-      <div class="tag">Hệ sinh thái khởi nghiệp – Đổi mới sáng tạo</div>
-      <div class="orbit">
-        <svg viewBox="0 0 560 560" role="img" aria-label="Hệ sinh thái khởi nghiệp – Đổi mới sáng tạo: THiHUB và Startup cùng ở trung tâm, tác động qua lại hai chiều; vành ngoài có tám nhóm, từ đỉnh xuôi chiều kim đồng hồ: Nhà nước, Viện và Trường Đại học, Chuyên gia và cố vấn, Nhà đầu tư thiên thần, Quỹ đầu tư mạo hiểm, Tổ chức hỗ trợ, Tổ chức quốc tế, Nhà doanh nghiệp">
-          <circle class="ring" cx="280" cy="280" r="240" stroke-opacity=".45"/>
-          <circle class="ring" cx="280" cy="280" r="152" stroke-opacity=".55"/>
-          <circle class="ring dash" cx="280" cy="280" r="124"/>
-          <g class="spin"><circle class="sat" cx="280" cy="40" r="4"/><circle class="sat" cx="520" cy="280" r="3"/><circle class="sat" cx="110" cy="450" r="3.5"/></g>
-          <g class="spin rev"><circle class="sat" cx="280" cy="404" r="3"/><circle class="sat" cx="192" cy="192" r="2.5"/></g>
-          <line class="link" x1="280" y1="280" x2="280" y2="95"/><line class="link" x1="280" y1="280" x2="411" y2="149"/><line class="link" x1="280" y1="280" x2="465" y2="280"/><line class="link" x1="280" y1="280" x2="411" y2="411"/><line class="link" x1="280" y1="280" x2="280" y2="465"/><line class="link" x1="280" y1="280" x2="149" y2="411"/><line class="link" x1="280" y1="280" x2="95" y2="280"/><line class="link" x1="280" y1="280" x2="149" y2="149"/><line class="flow" x1="280" y1="280" x2="280" y2="95" style="animation-delay:0.00s"/><line class="flow bk" x1="280" y1="280" x2="280" y2="95" style="animation-delay:1.45s"/><line class="flow" x1="280" y1="280" x2="411" y2="149" style="animation-delay:0.36s"/><line class="flow bk" x1="280" y1="280" x2="411" y2="149" style="animation-delay:1.81s"/><line class="flow" x1="280" y1="280" x2="465" y2="280" style="animation-delay:0.72s"/><line class="flow bk" x1="280" y1="280" x2="465" y2="280" style="animation-delay:2.17s"/><line class="flow" x1="280" y1="280" x2="411" y2="411" style="animation-delay:1.08s"/><line class="flow bk" x1="280" y1="280" x2="411" y2="411" style="animation-delay:2.53s"/><line class="flow" x1="280" y1="280" x2="280" y2="465" style="animation-delay:1.44s"/><line class="flow bk" x1="280" y1="280" x2="280" y2="465" style="animation-delay:2.89s"/><line class="flow" x1="280" y1="280" x2="149" y2="411" style="animation-delay:1.80s"/><line class="flow bk" x1="280" y1="280" x2="149" y2="411" style="animation-delay:3.25s"/><line class="flow" x1="280" y1="280" x2="95" y2="280" style="animation-delay:2.16s"/><line class="flow bk" x1="280" y1="280" x2="95" y2="280" style="animation-delay:3.61s"/><line class="flow" x1="280" y1="280" x2="149" y2="149" style="animation-delay:2.52s"/><line class="flow bk" x1="280" y1="280" x2="149" y2="149" style="animation-delay:3.97s"/>
-          <circle class="pulse" cx="280" cy="280" r="90"/>
-          <g class="nd cnd" data-k="st" tabindex="0" role="button" aria-label="THiHUB và Startup cùng ở trung tâm, tác động qua lại — bấm để xem các giai đoạn khởi nghiệp">
-            <circle class="core" cx="280" cy="280" r="90"/>
-            <text class="c1" x="280" y="260" text-anchor="middle">THiHUB</text>
-            <path class="ax" d="M280 270V294"/>
-            <path class="ax" d="m275 275 5-5 5 5M275 289l5 5 5-5"/>
-            <circle class="seedglow" cx="280" cy="312" r="34"/><circle class="seed" cx="280" cy="312" r="30"/><circle class="seed d2" cx="280" cy="312" r="30"/><circle class="seed d3" cx="280" cy="312" r="30"/><text class="c3" x="280" y="317" text-anchor="middle">STARTUP</text>
-          </g>
-
-          <g class="nd" data-k="nn" tabindex="0" role="button" aria-label="Nhà nước"><rect x="187" y="74" width="186" height="42" rx="21"/><use class="ic" href="#i-gov" x="201" y="86" width="18" height="18"/><text x="227" y="99.5">Nhà nước</text></g>
-          <g class="nd" data-k="vt" tabindex="0" role="button" aria-label="Viện và Trường Đại học"><rect x="318" y="128" width="186" height="42" rx="21"/><use class="ic" href="#i-cap" x="332" y="140" width="18" height="18"/><text x="358" y="153.5">Viện/Trường Đại học</text></g>
-          <g class="nd" data-k="cg" tabindex="0" role="button" aria-label="Chuyên gia và cố vấn"><rect x="372" y="259" width="186" height="42" rx="21"/><use class="ic" href="#i-expert" x="386" y="271" width="18" height="18"/><text x="412" y="284.5">Chuyên gia và cố vấn</text></g>
-          <g class="nd" data-k="tt" tabindex="0" role="button" aria-label="Nhà đầu tư thiên thần"><rect x="318" y="390" width="186" height="42" rx="21"/><use class="ic" href="#i-angel" x="332" y="402" width="18" height="18"/><text x="358" y="415.5">Nhà đầu tư thiên thần</text></g>
-          <g class="nd" data-k="qm" tabindex="0" role="button" aria-label="Quỹ đầu tư mạo hiểm"><rect x="187" y="444" width="186" height="42" rx="21"/><use class="ic" href="#i-fund" x="201" y="456" width="18" height="18"/><text x="227" y="469.5">Quỹ đầu tư mạo hiểm</text></g>
-          <g class="nd grp" data-k="ht" tabindex="0" role="button" aria-label="Tổ chức hỗ trợ, ô nhóm, bấm để xem các thành phần"><rect x="56" y="390" width="186" height="42" rx="21"/><use class="ic" href="#i-support" x="70" y="402" width="18" height="18"/><text x="96" y="415.5">Tổ chức hỗ trợ</text></g>
-          <g class="nd" data-k="qt" tabindex="0" role="button" aria-label="Tổ chức quốc tế"><rect x="2" y="259" width="186" height="42" rx="21"/><use class="ic" href="#i-globe" x="16" y="271" width="18" height="18"/><text x="42" y="284.5">Tổ chức quốc tế</text></g>
-          <g class="nd grp" data-k="dn" tabindex="0" role="button" aria-label="Nhà doanh nghiệp, ô nhóm, bấm để xem các thành phần"><rect x="56" y="128" width="186" height="42" rx="21"/><use class="ic" href="#i-biz" x="70" y="140" width="18" height="18"/><text x="96" y="153.5">Nhà doanh nghiệp</text></g>
-        </svg>
-        <div class="panel" id="panel" role="dialog" aria-live="polite"><button class="x" type="button" id="panel-x" aria-label="Đóng">×</button><b id="panel-t"></b><ul id="panel-l"></ul><a id="panel-a" href="#"></a></div>
+    <!-- ▼ DÙNG CHUNG: HEADER · bản gốc: partials/header.html — dev include, không sửa tay ở đây -->
+    <a class="skip" href="#main">Bỏ qua tới nội dung chính</a>
+    <header class="h">
+      <div class="container">
+        <a class="lk" href="index.html" aria-label="Trung tâm Đổi mới sáng tạo tỉnh Thanh Hóa – Trang chủ"><img
+            class="lg-l" src="assets/img/logo-nen-sang.png" alt="THiHUB"><img class="lg-d"
+            src="assets/img/logo-nen-toi.png" alt="THiHUB"><span class="rule"></span><span class="tx"><span
+              class="name"><span class="nb">Trung tâm Đổi mới sáng tạo</span> <span class="nb">tỉnh Thanh
+                Hóa</span></span></span></a>
+        <nav class="menu" id="menu" aria-label="Menu chính">
+          <ul>
+            <li class="ni has-sub"><button class="nt" type="button" aria-expanded="false" aria-controls="sm-1">Về
+                THiHUB<svg class="ico" aria-hidden="true">
+                  <use href="#i-chev" />
+                </svg></button>
+              <ul class="dd" id="sm-1">
+                <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+                <li><a href="co-so-hinh-thanh.html">Cơ sở hình thành</a></li>
+                <li><a href="nguon-luc-sang-lap.html">Nguồn lực sáng lập</a></li>
+                <li><a href="co-cau-to-chuc.html">Cơ cấu tổ chức</a></li>
+              </ul>
+            </li>
+            <li class="ni has-sub"><button class="nt" type="button" aria-expanded="false" aria-controls="sm-2">Dịch
+                vụ<svg class="ico" aria-hidden="true">
+                  <use href="#i-chev" />
+                </svg></button>
+              <ul class="dd two" id="sm-2">
+                <li class="colw"><span class="ch">Dịch vụ</span>
+                  <ul>
+                    <li><a href="truc-cot-loi.html">Bốn trục cốt lõi</a></li>
+                    <li><a href="tu-van.html">Tư vấn dự án, đề án, chính sách</a></li>
+                    <li><a href="nghien-cuu-chuyen-giao.html">Nghiên cứu, phát triển và chuyển giao công nghệ</a></li>
+                    <li><a href="uom-tao.html">Ươm tạo và hỗ trợ khởi nghiệp</a></li>
+                    <li><a href="chuyen-doi-so.html">Chuyển đổi số và dịch vụ CNTT</a></li>
+                    <li><a href="dao-tao-co-van.html">Đào tạo, cố vấn</a></li>
+                  </ul>
+                </li>
+                <li class="colw"><span class="ch">Giải quyết bài toán</span>
+                  <ul>
+                    <li><a href="bai-toan.html">Từ bài toán đến giải pháp</a></li>
+                    <li><a href="gui-bai-toan.html">Gửi bài toán</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+            <li class="ni has-sub"><button class="nt" type="button" aria-expanded="false" aria-controls="sm-3">Sản
+                phẩm<svg class="ico" aria-hidden="true">
+                  <use href="#i-chev" />
+                </svg></button>
+              <ul class="dd" id="sm-3">
+                <li><a href="nen-tang-so.html">Nền tảng số</a></li>
+                <li><a href="phan-mem-ung-dung.html">Phần mềm ứng dụng</a></li>
+                <li><a href="giai-phap-theo-yeu-cau.html">Giải pháp theo yêu cầu</a></li>
+              </ul>
+            </li>
+            <li class="ni has-sub"><button class="nt" type="button" aria-expanded="false" aria-controls="sm-4">Hệ sinh
+                thái<svg class="ico" aria-hidden="true">
+                  <use href="#i-chev" />
+                </svg></button>
+              <ul class="dd" id="sm-4">
+                <li><a href="mo-hinh-lien-ket.html">Mô hình liên kết</a></li>
+                <li><a href="khong-gian.html">Không gian đổi mới sáng tạo</a></li>
+                <li><a href="chuyen-gia.html">Mạng lưới chuyên gia</a></li>
+                <li><a href="doi-tac.html">Đối tác và hợp tác quốc tế</a></li>
+              </ul>
+            </li>
+            <li class="ni has-sub"><button class="nt" type="button" aria-expanded="false" aria-controls="sm-5">Hoạt
+                động<svg class="ico" aria-hidden="true">
+                  <use href="#i-chev" />
+                </svg></button>
+              <ul class="dd" id="sm-5">
+                <li><a href="tin-tuc.html">Tin tức</a></li>
+                <li><a href="su-kien.html">Lịch sự kiện</a></li>
+                <li><a href="thong-cao-bao-chi.html">Thông cáo báo chí</a></li>
+              </ul>
+            </li>
+            <li class="ni has-sub"><button class="nt" type="button" aria-expanded="false" aria-controls="sm-6">Liên
+                hệ<svg class="ico" aria-hidden="true">
+                  <use href="#i-chev" />
+                </svg></button>
+              <ul class="dd" id="sm-6">
+                <li><a href="lien-he.html">Thông tin liên hệ</a></li>
+                <li><a href="tuyen-dung.html">Tuyển dụng</a></li>
+              </ul>
+            </li>
+            <li class="m-cta"><a href="gui-bai-toan.html">Gửi bài toán</a></li>
+          </ul>
+        </nav>
+        <div class="tools">
+          <a class="pillbtn" id="lang-btn" href="en/index.html" hreflang="en" aria-label="English version"><svg
+              class="ico" style="width:16px;height:16px">
+              <use href="#i-globe" />
+            </svg><span id="lang-label">EN</span></a>
+          <button class="pillbtn" type="button" id="mode-btn" aria-label="Chuyển chế độ Ngày/Đêm"><svg class="ico"
+              style="width:16px;height:16px">
+              <use id="mode-use" href="#i-sun" />
+            </svg><span id="mode-label">Ngày</span></button>
+          <button class="pillbtn burger" type="button" id="burger" aria-expanded="false" aria-controls="menu"
+            aria-label="Mở menu">☰</button>
+          <a class="cta" href="gui-bai-toan.html">Kết nối với THiHUB</a>
+        </div>
       </div>
-      <p class="hint">Bấm vào từng nhóm để xem chi tiết.</p>
-      <div class="goal"><span class="g1">Mục tiêu trở thành Trung tâm đổi mới sáng tạo cấp tỉnh</span><span class="garr" aria-hidden="true">↓</span><span class="g2">Tiến tới Trung tâm đổi mới sáng tạo cấp quốc gia</span></div>
-    </div>
-  </div>
-</section>
+    </header>
+    <!-- ▲ HẾT DÙNG CHUNG: HEADER -->
 
-<!-- ▲ HẾT KHỐI 1 -->
+    <main id="main">
+      <div class="home-stage">
+      <canvas id="net" aria-hidden="true"></canvas>
+      
 
-<!-- ▼ KHỐI TRANG CHỦ 2: DẢI SỐ LIỆU · BẬT mặc định · ADMIN: 4 mục tiêu của tỉnh (nhãn, số, chú thích) -->
-<div class="stats"><div class="container">
-  <div class="sh2">Mục tiêu phát triển của tỉnh Thanh Hóa đến năm 2030</div>
-  <div class="grid">
-    <div class="stat"><small>Chỉ số đổi mới sáng tạo cấp tỉnh</small><b>TOP <em>10</em></b><span>cả nước (PII)</span></div>
-    <div class="stat"><small>Khởi nghiệp sáng tạo</small><b>150</b><span>doanh nghiệp khởi nghiệp sáng tạo</span></div>
-    <div class="stat"><small>Khoa học và công nghệ</small><b>50</b><span>doanh nghiệp khoa học và công nghệ</span></div>
-    <div class="stat"><small>Hạ tầng ươm tạo</small><b>08</b><span>vườn ươm / trung tâm đổi mới sáng tạo</span></div>
-  </div>
-</div></div>
+      
 
-<!-- ▲ HẾT KHỐI 2 -->
+      <!-- ▼ KHỐI TRANG CHỦ 1: HERO + SƠ ĐỒ HỆ SINH THÁI · BẬT (khối chính, không tắt) · ADMIN: câu dẫn, bốn vai; danh sách trong panel sửa ở main.js mục 4 -->
+      <section class="hero">
+        
 
-<!-- ▼ KHỐI TRANG CHỦ 3: HOẠT ĐỘNG MỚI NHẤT · BẬT mặc định · ADMIN: tick "nổi bật" cho 2 tin; cột phải tự lấy 8–10 tin mới nhất theo ngày -->
-<section class="s" id="tin-tuc"><div class="container">
-  <div class="sh"><div class="l"><span class="kicker">Hoạt động mới nhất</span><h2 class="sr">Tin nổi bật</h2></div><a class="more" href="tin-tuc-tat-ca.html">Tất cả tin tức →</a></div>
-  <div class="news3">
-    <a class="ncard" href="tin-13.html" data-cat="su-kien"><div class="img ph-city"><span class="phm">Ảnh minh họa</span></div><div class="b"><span class="m">Sự kiện · 30/11/2026</span><h3>Trái Tim Thanh Hóa lọt Top 30 Data for Life 2026: Dấu ấn phối hợp của THiHUB và các đơn vị</h3><p>Làm thế nào để từng giọt máu đến đúng người, đúng lúc? Từ bài toán cấp thiết trong cấp cứu và điều trị, đội thi Trái Tim Thanh Hóa mang đến Data for Life 2026 giải pháp kết nối dữ liệu, điều phối nguồn máu và vận chuyển bằng thiết bị bay không người lái — qua đó ghi tên vào Top 30 của cuộc thi.</p></div></a><a class="ncard" href="tin-12.html" data-cat="tin-thihub"><div class="img ph-port"><span class="phm">Ảnh minh họa</span></div><div class="b"><span class="m">Tin THiHUB · 25/11/2026</span><h3>THiHUB giới thiệu và tài trợ các sản phẩm phần mềm cho Trường Đại học Hồng Đức, các trường cao đẳng và doanh nghiệp trên địa bàn tỉnh Thanh Hóa.</h3><p>Một học phần được bổ sung công cụ thực hành, một doanh nghiệp tìm được phần mềm phù hợp, một sản phẩm Việt được hoàn thiện từ góp ý của người dùng — đó là những kết quả thiết thực mà THiHUB hướng tới thông qua Hội nghị giới thiệu và tài trợ các sản phẩm phần mềm diễn ra chiều 25/11/2026 tại Trường Đại học Hồng Đức.</p></div></a>
-    <div class="nlist">
-      <span class="m">Tin mới nhất</span>
-      <div class="nscroll" tabindex="0" role="region" aria-label="Danh sách tin mới nhất, cuộn để xem thêm">
-      <a class="nrow" href="tin-11.html"><span class="th ph-space"><span class="phm sm"></span></span><span><h4>THiHUB tham dự giao ban doanh nghiệp quý III/2026: Đồng hành cùng chuyển đổi số và đổi mới sáng tạo</h4><small>Sự kiện · 03/10/2026</small></span></a>
-      <a class="nrow" href="tin-10.html"><span class="th ph-field"><span class="phm sm"></span></span><span><h4>THiHUB THAM DỰ HỘI THẢO “KHỞI NGHIỆP ĐỔI MỚI SÁNG TẠO TRONG GIÁO DỤC ĐẠI HỌC” TẠI HUẾ</h4><small>Sự kiện · 02/10/2026</small></span></a>
-      <a class="nrow" href="tin-09.html"><span class="th ph-city"><span class="phm sm"></span></span><span><h4>THiHUB chính thức đi vào hoạt động, trở thành đầu mối đổi mới sáng tạo của tỉnh</h4><small>Tin THiHUB · 28/09/2026</small></span></a>
-      <a class="nrow" href="tin-08.html"><span class="th ph-port"><span class="phm sm"></span></span><span><h4>Ký kết hợp tác với đối tác trong lĩnh vực kinh tế biển – logistics</h4><small>Tin THiHUB · 26/09/2026</small></span></a>
-      <a class="nrow" href="tin-07.html"><span class="th ph-space"><span class="phm sm"></span></span><span><h4>Không gian đổi mới sáng tạo THiHUB</h4><small>Tin THiHUB · 24/09/2026</small></span></a>
-      <a class="nrow" href="tin-06.html"><span class="th ph-field"><span class="phm sm"></span></span><span><h4>Diễn đàn kết nối đầu tư đổi mới sáng tạo</h4><small>Sự kiện · 22/09/2026</small></span></a>
-      <a class="nrow" href="tin-05.html"><span class="th ph-city"><span class="phm sm"></span></span><span><h4>Chương trình ươm tạo doanh nghiệp khởi nghiệp sáng tạo</h4><small>Tin THiHUB · 20/09/2026</small></span></a>
-      <a class="nrow" href="tin-04.html"><span class="th ph-port"><span class="phm sm"></span></span><span><h4>Thông cáo báo chí về hoạt động của Trung tâm</h4><small>Thông cáo báo chí · 18/09/2026</small></span></a>
+          
+
+      
+      
+        <div class="container">
+          <div>
+
+            <h1 class="sr">Kết nối để cùng giải quyết <span>những bài toán lớn</span></h1>
+
+
+            <div class="nlist hero-nlist hn-few"><span class="m">Tin mới nhất</span>
+              <div class="nscroll" tabindex="0" role="region" aria-label="Danh sách tin mới nhất, cuộn để xem thêm"><a
+                  class="nrow" href="tin-13.html"><span class="th ph-city"><span class="phm sm"></span></span><span>
+                    <h4>Trái Tim Thanh Hóa lọt Top 30 Data for Life 2026: Dấu ấn phối hợp của THiHUB và các đơn vị</h4>
+                    <p class="ex">Làm thế nào để từng giọt máu đến đúng người, đúng lúc? Từ bài toán cấp thiết trong cấp
+                      cứu và điều trị, đội thi Trái Tim Thanh Hóa mang đến Data for Life 2026 giải pháp kết nối dữ liệu,
+                      điều phối nguồn máu và vận chuyển bằng thiết bị bay không người lái — qua đó ghi tên vào Top 30
+                      của cuộc thi.</p><small>Sự kiện · 30/11/2026</small>
+                  </span></a><a class="nrow" href="tin-12.html"><span class="th ph-port"><span
+                      class="phm sm"></span></span><span>
+                    <h4>THiHUB giới thiệu và tài trợ các sản phẩm phần mềm cho Trường Đại học Hồng Đức, các trường cao
+                      đẳng và doanh nghiệp trên địa bàn tỉnh Thanh Hóa.</h4>
+                    <p class="ex">Một học phần được bổ sung công cụ thực hành, một doanh nghiệp tìm được phần mềm phù
+                      hợp, một sản phẩm Việt được hoàn thiện từ góp ý của người dùng — đó là những kết quả thiết thực mà
+                      THiHUB hướng tới thông qua Hội nghị giới thiệu và tài trợ các sản phẩm phần mềm diễn ra chiều
+                      25/11/2026 tại Trường Đại học Hồng Đức.</p><small>Tin THiHUB · 25/11/2026</small>
+                  </span></a><a class="nrow" href="tin-11.html"><span class="th ph-space"><span
+                      class="phm sm"></span></span><span>
+                    <h4>THiHUB tham dự giao ban doanh nghiệp quý III/2026: Đồng hành cùng chuyển đổi số và đổi mới sáng
+                      tạo</h4>
+                    <p class="ex">Ngày 01/10/2026, Công ty Cổ phần Trung tâm Đổi mới Sáng tạo tỉnh Thanh Hóa (THiHUB)
+                      tham dự Hội nghị giao ban quý III năm 2026 với cộng đồng doanh nghiệp tỉnh Thanh Hóa, đóng góp
+                      tham luận về giải pháp hỗ trợ doanh nghiệp nhỏ và vừa trong chuyển đổi số và hỗ trợ doanh nghiệp
+                      khởi nghiệp, đổi mới sáng tạo.</p><small>Sự kiện · 03/10/2026</small>
+                  </span></a><a class="nrow" href="tin-10.html"><span class="th ph-field"><span
+                      class="phm sm"></span></span><span>
+                    <h4>THiHUB THAM DỰ HỘI THẢO “KHỞI NGHIỆP ĐỔI MỚI SÁNG TẠO TRONG GIÁO DỤC ĐẠI HỌC” TẠI HUẾ</h4>
+                    <p class="ex">Trong hai ngày 17 – 18/9, Ban Lãnh đạo THiHUB đã tham dự Hội thảo “Khởi nghiệp đổi mới
+                      sáng tạo trong giáo dục đại học” tại Đại học Huế.</p><small>Sự kiện · 02/10/2026</small>
+                  </span></a></div><a class="more" href="tin-tuc-tat-ca.html">Xem tất cả tin tức →</a>
+            </div>
+      <div class="stats"><div class="container"><div class="sh2">Mục tiêu phát triển của tỉnh Thanh Hóa đến năm 2030</div><div class="grid">
+            <div class="stat"><small>Chỉ số đổi mới sáng tạo cấp tỉnh</small><b>TOP <em>10</em></b><span>cả nước
+                (PII)</span></div>
+            <div class="stat"><small>Khởi nghiệp sáng tạo</small><b>150</b><span>doanh nghiệp khởi nghiệp sáng
+                tạo</span></div>
+            <div class="stat"><small>Khoa học và công nghệ</small><b>50</b><span>doanh nghiệp khoa học và công
+                nghệ</span></div>
+            <div class="stat"><small>Hạ tầng ươm tạo</small><b>08</b><span>vườn ươm / trung tâm đổi mới sáng tạo</span>
+            </div>
+          </div></div></div>
+          </div>
+
+          <div class="eco">
+            <div class="tag">Hệ sinh thái khởi nghiệp – Đổi mới sáng tạo</div>
+            <div class="orbit">
+              <svg viewBox="0 0 560 560" role="img"
+                aria-label="Hệ sinh thái khởi nghiệp – Đổi mới sáng tạo: THiHUB và Startup cùng ở trung tâm, tác động qua lại hai chiều; vành ngoài có tám nhóm, từ đỉnh xuôi chiều kim đồng hồ: Nhà nước, Viện và Trường Đại học, Chuyên gia và cố vấn, Nhà đầu tư thiên thần, Quỹ đầu tư mạo hiểm, Tổ chức hỗ trợ, Tổ chức quốc tế, Nhà doanh nghiệp">
+                <circle class="ring" cx="280" cy="280" r="240" stroke-opacity=".45" />
+                <circle class="ring" cx="280" cy="280" r="152" stroke-opacity=".55" />
+                <circle class="ring dash" cx="280" cy="280" r="124" />
+                <g class="spin">
+                  <circle class="sat" cx="280" cy="40" r="4" />
+                  <circle class="sat" cx="520" cy="280" r="3" />
+                  <circle class="sat" cx="110" cy="450" r="3.5" />
+                </g>
+                <g class="spin rev">
+                  <circle class="sat" cx="280" cy="404" r="3" />
+                  <circle class="sat" cx="192" cy="192" r="2.5" />
+                </g>
+                <line class="link" x1="280" y1="280" x2="280" y2="95" />
+                <line class="link" x1="280" y1="280" x2="411" y2="149" />
+                <line class="link" x1="280" y1="280" x2="465" y2="280" />
+                <line class="link" x1="280" y1="280" x2="411" y2="411" />
+                <line class="link" x1="280" y1="280" x2="280" y2="465" />
+                <line class="link" x1="280" y1="280" x2="149" y2="411" />
+                <line class="link" x1="280" y1="280" x2="95" y2="280" />
+                <line class="link" x1="280" y1="280" x2="149" y2="149" />
+                <line class="flow" x1="280" y1="280" x2="280" y2="95" style="animation-delay:0.00s" />
+                <line class="flow bk" x1="280" y1="280" x2="280" y2="95" style="animation-delay:1.45s" />
+                <line class="flow" x1="280" y1="280" x2="411" y2="149" style="animation-delay:0.36s" />
+                <line class="flow bk" x1="280" y1="280" x2="411" y2="149" style="animation-delay:1.81s" />
+                <line class="flow" x1="280" y1="280" x2="465" y2="280" style="animation-delay:0.72s" />
+                <line class="flow bk" x1="280" y1="280" x2="465" y2="280" style="animation-delay:2.17s" />
+                <line class="flow" x1="280" y1="280" x2="411" y2="411" style="animation-delay:1.08s" />
+                <line class="flow bk" x1="280" y1="280" x2="411" y2="411" style="animation-delay:2.53s" />
+                <line class="flow" x1="280" y1="280" x2="280" y2="465" style="animation-delay:1.44s" />
+                <line class="flow bk" x1="280" y1="280" x2="280" y2="465" style="animation-delay:2.89s" />
+                <line class="flow" x1="280" y1="280" x2="149" y2="411" style="animation-delay:1.80s" />
+                <line class="flow bk" x1="280" y1="280" x2="149" y2="411" style="animation-delay:3.25s" />
+                <line class="flow" x1="280" y1="280" x2="95" y2="280" style="animation-delay:2.16s" />
+                <line class="flow bk" x1="280" y1="280" x2="95" y2="280" style="animation-delay:3.61s" />
+                <line class="flow" x1="280" y1="280" x2="149" y2="149" style="animation-delay:2.52s" />
+                <line class="flow bk" x1="280" y1="280" x2="149" y2="149" style="animation-delay:3.97s" />
+                <circle class="pulse" cx="280" cy="280" r="90" />
+                <g class="nd cnd" data-k="st" tabindex="0" role="button"
+                  aria-label="THiHUB và Startup cùng ở trung tâm, tác động qua lại — bấm để xem các giai đoạn khởi nghiệp">
+                  <circle class="core" cx="280" cy="280" r="90" />
+                  <text class="c1" x="280" y="260" text-anchor="middle">THiHUB</text>
+                  <path class="ax" d="M280 270V294" />
+                  <path class="ax" d="m275 275 5-5 5 5M275 289l5 5 5-5" />
+                  <circle class="seedglow" cx="280" cy="312" r="34" />
+                  <circle class="seed" cx="280" cy="312" r="30" />
+                  <circle class="seed d2" cx="280" cy="312" r="30" />
+                  <circle class="seed d3" cx="280" cy="312" r="30" /><text class="c3" x="280" y="317"
+                    text-anchor="middle">STARTUP</text>
+                </g>
+
+                <g class="nd" data-k="nn" tabindex="0" role="button" aria-label="Nhà nước">
+                  <rect x="187" y="74" width="186" height="42" rx="21" />
+                  <use class="ic" href="#i-gov" x="201" y="86" width="18" height="18" /><text x="227" y="99.5">Nhà
+                    nước</text>
+                </g>
+                <g class="nd" data-k="vt" tabindex="0" role="button" aria-label="Viện và Trường Đại học">
+                  <rect x="318" y="128" width="186" height="42" rx="21" />
+                  <use class="ic" href="#i-cap" x="332" y="140" width="18" height="18" /><text x="358"
+                    y="153.5">Viện/Trường Đại học</text>
+                </g>
+                <g class="nd" data-k="cg" tabindex="0" role="button" aria-label="Chuyên gia và cố vấn">
+                  <rect x="372" y="259" width="186" height="42" rx="21" />
+                  <use class="ic" href="#i-expert" x="386" y="271" width="18" height="18" /><text x="412"
+                    y="284.5">Chuyên gia và cố vấn</text>
+                </g>
+                <g class="nd" data-k="tt" tabindex="0" role="button" aria-label="Nhà đầu tư thiên thần">
+                  <rect x="318" y="390" width="186" height="42" rx="21" />
+                  <use class="ic" href="#i-angel" x="332" y="402" width="18" height="18" /><text x="358" y="415.5">Nhà
+                    đầu tư thiên thần</text>
+                </g>
+                <g class="nd" data-k="qm" tabindex="0" role="button" aria-label="Quỹ đầu tư mạo hiểm">
+                  <rect x="187" y="444" width="186" height="42" rx="21" />
+                  <use class="ic" href="#i-fund" x="201" y="456" width="18" height="18" /><text x="227" y="469.5">Quỹ
+                    đầu tư mạo hiểm</text>
+                </g>
+                <g class="nd grp" data-k="ht" tabindex="0" role="button"
+                  aria-label="Tổ chức hỗ trợ, ô nhóm, bấm để xem các thành phần">
+                  <rect x="56" y="390" width="186" height="42" rx="21" />
+                  <use class="ic" href="#i-support" x="70" y="402" width="18" height="18" /><text x="96" y="415.5">Tổ
+                    chức hỗ trợ</text>
+                </g>
+                <g class="nd" data-k="qt" tabindex="0" role="button" aria-label="Tổ chức quốc tế">
+                  <rect x="2" y="259" width="186" height="42" rx="21" />
+                  <use class="ic" href="#i-globe" x="16" y="271" width="18" height="18" /><text x="42" y="284.5">Tổ chức
+                    quốc tế</text>
+                </g>
+                <g class="nd grp" data-k="dn" tabindex="0" role="button"
+                  aria-label="Nhà doanh nghiệp, ô nhóm, bấm để xem các thành phần">
+                  <rect x="56" y="128" width="186" height="42" rx="21" />
+                  <use class="ic" href="#i-biz" x="70" y="140" width="18" height="18" /><text x="96" y="153.5">Nhà doanh
+                    nghiệp</text>
+                </g>
+              </svg>
+              <div class="panel" id="panel" role="dialog" aria-live="polite"><button class="x" type="button"
+                  id="panel-x" aria-label="Đóng">×</button><b id="panel-t"></b>
+                <ul id="panel-l"></ul><a id="panel-a" href="#"></a>
+              </div>
+            </div>
+            <p class="hint">Chọn một nhóm để xem chi tiết.</p>
+            <div class="goal"><span class="g1">Mục tiêu trở thành Trung tâm đổi mới sáng tạo cấp tỉnh</span><span class="garr" aria-hidden="true">↓</span><span class="g2">Tiến tới Trung tâm đổi mới sáng tạo cấp quốc gia</span></div>
+          </div>
+        </div>
+      </section>
+      
+      
+      <!-- ▼ KHỐI TRANG CHỦ 5: ĐỐI TÁC VÀ MẠNG LƯỚI · BẬT mặc định · ADMIN: cùng dữ liệu với trang Đối tác và hợp tác quốc tế (tên, logo) -->
+      <section class="s" id="doi-tac">
+        <div class="container">
+          <div class="sh">
+            <div class="l"><span class="kicker">Đối tác và mạng lưới</span>
+              <h2 class="sr">Cùng kiến tạo hệ sinh thái</h2>
+            </div>
+            <a class="partner-more" href="doi-tac.html">Mạng lưới đối tác <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="marquee" aria-label="Đối tác và mạng lưới của THiHUB">
+          <div class="row">
+            <div class="plogo">UBND tỉnh Thanh Hóa</div>
+            <div class="plogo">Sở Khoa học và Công nghệ tỉnh Thanh Hóa</div>
+            <div class="plogo">Trường Đại học Hồng Đức</div>
+            <div class="plogo">Công ty Cổ phần Công Nông nghiệp Tiến Nông</div>
+            <div class="plogo">Công ty TNHH Minh Lộ</div>
+            <div class="plogo">Công ty Cổ phần Thương mại Công nghệ G8</div>
+            <div class="plogo">Hệ thống các ngân hàng</div>
+            <div class="plogo" aria-hidden="true">UBND tỉnh Thanh Hóa</div>
+            <div class="plogo" aria-hidden="true">Sở Khoa học và Công nghệ tỉnh Thanh Hóa</div>
+            <div class="plogo" aria-hidden="true">Trường Đại học Hồng Đức</div>
+            <div class="plogo" aria-hidden="true">Công ty Cổ phần Công Nông nghiệp Tiến Nông</div>
+            <div class="plogo" aria-hidden="true">Công ty TNHH Minh Lộ</div>
+            <div class="plogo" aria-hidden="true">Công ty Cổ phần Thương mại Công nghệ G8</div>
+            <div class="plogo" aria-hidden="true">Hệ thống các ngân hàng</div>
+          
+            <div class="plogo" aria-hidden="true">UBND tỉnh Thanh Hóa</div>
+            <div class="plogo" aria-hidden="true">Sở Khoa học và Công nghệ tỉnh Thanh Hóa</div>
+            <div class="plogo" aria-hidden="true">Trường Đại học Hồng Đức</div>
+            <div class="plogo" aria-hidden="true">Công ty Cổ phần Công Nông nghiệp Tiến Nông</div>
+            <div class="plogo" aria-hidden="true">Công ty TNHH Minh Lộ</div>
+            <div class="plogo" aria-hidden="true">Công ty Cổ phần Thương mại Công nghệ G8</div>
+            <div class="plogo" aria-hidden="true">Hệ thống các ngân hàng</div></div>
+        </div>
+        <div class="container partner-footer">
+          <p class="pfn">Mạng lưới đối tác đang được hình thành.</p>
+        </div>
+      </section>
       </div>
-      <a class="more" href="tin-tuc-tat-ca.html">Xem tất cả tin tức →</a>
-    </div>
+
+      <!-- ▲ HẾT KHỐI 5 -->
+      
+
+
+
+      
+
+      
+
+      <!-- ▲ HẾT KHỐI 1 -->
+
+      
+
+      
+
+      <!-- ▼ KHỐI TRANG CHỦ 3: HOẠT ĐỘNG MỚI NHẤT · BẬT mặc định · ADMIN: tick "nổi bật" cho 2 tin; cột phải tự lấy 8–10 tin mới nhất theo ngày -->
+      <section class="s" id="tin-tuc">
+        <div class="container">
+          <div class="sh">
+            <div class="l"><span class="kicker">Hoạt động mới nhất</span>
+              <h2 class="sr">Tin nổi bật</h2>
+            </div><a class="more" href="tin-tuc-tat-ca.html">Tất cả tin tức →</a>
+          </div>
+          <div class="news3">
+            <a class="ncard" href="tin-13.html" data-cat="su-kien">
+              <div class="img ph-city"><span class="phm">Ảnh minh họa</span></div>
+              <div class="b"><span class="m">Sự kiện · 30/11/2026</span>
+                <h3>Trái Tim Thanh Hóa lọt Top 30 Data for Life 2026: Dấu ấn phối hợp của THiHUB và các đơn vị</h3>
+                <p>Làm thế nào để từng giọt máu đến đúng người, đúng lúc? Từ bài toán cấp thiết trong cấp cứu và điều
+                  trị, đội thi Trái Tim Thanh Hóa mang đến Data for Life 2026 giải pháp kết nối dữ liệu, điều phối nguồn
+                  máu và vận chuyển bằng thiết bị bay không người lái — qua đó ghi tên vào Top 30 của cuộc thi.</p>
+              </div>
+            </a><a class="ncard" href="tin-12.html" data-cat="tin-thihub">
+              <div class="img ph-port"><span class="phm">Ảnh minh họa</span></div>
+              <div class="b"><span class="m">Tin THiHUB · 25/11/2026</span>
+                <h3>THiHUB giới thiệu và tài trợ các sản phẩm phần mềm cho Trường Đại học Hồng Đức, các trường cao đẳng
+                  và doanh nghiệp trên địa bàn tỉnh Thanh Hóa.</h3>
+                <p>Một học phần được bổ sung công cụ thực hành, một doanh nghiệp tìm được phần mềm phù hợp, một sản phẩm
+                  Việt được hoàn thiện từ góp ý của người dùng — đó là những kết quả thiết thực mà THiHUB hướng tới
+                  thông qua Hội nghị giới thiệu và tài trợ các sản phẩm phần mềm diễn ra chiều 25/11/2026 tại Trường Đại
+                  học Hồng Đức.</p>
+              </div>
+            </a>
+            <div class="nlist">
+              <span class="m">Tin mới nhất</span>
+              <div class="nscroll" tabindex="0" role="region" aria-label="Danh sách tin mới nhất, cuộn để xem thêm">
+                <a class="nrow" href="tin-11.html"><span class="th ph-space"><span class="phm sm"></span></span><span>
+                    <h4>THiHUB tham dự giao ban doanh nghiệp quý III/2026: Đồng hành cùng chuyển đổi số và đổi mới sáng
+                      tạo</h4><small>Sự kiện · 03/10/2026</small>
+                  </span></a>
+                <a class="nrow" href="tin-10.html"><span class="th ph-field"><span class="phm sm"></span></span><span>
+                    <h4>THiHUB THAM DỰ HỘI THẢO “KHỞI NGHIỆP ĐỔI MỚI SÁNG TẠO TRONG GIÁO DỤC ĐẠI HỌC” TẠI HUẾ</h4>
+                    <small>Sự kiện · 02/10/2026</small>
+                  </span></a>
+                <a class="nrow" href="tin-09.html"><span class="th ph-city"><span class="phm sm"></span></span><span>
+                    <h4>THiHUB chính thức đi vào hoạt động, trở thành đầu mối đổi mới sáng tạo của tỉnh</h4><small>Tin
+                      THiHUB · 28/09/2026</small>
+                  </span></a>
+                <a class="nrow" href="tin-08.html"><span class="th ph-port"><span class="phm sm"></span></span><span>
+                    <h4>Ký kết hợp tác với đối tác trong lĩnh vực kinh tế biển – logistics</h4><small>Tin THiHUB ·
+                      26/09/2026</small>
+                  </span></a>
+                <a class="nrow" href="tin-07.html"><span class="th ph-space"><span class="phm sm"></span></span><span>
+                    <h4>Không gian đổi mới sáng tạo THiHUB</h4><small>Tin THiHUB · 24/09/2026</small>
+                  </span></a>
+                <a class="nrow" href="tin-06.html"><span class="th ph-field"><span class="phm sm"></span></span><span>
+                    <h4>Diễn đàn kết nối đầu tư đổi mới sáng tạo</h4><small>Sự kiện · 22/09/2026</small>
+                  </span></a>
+                <a class="nrow" href="tin-05.html"><span class="th ph-city"><span class="phm sm"></span></span><span>
+                    <h4>Chương trình ươm tạo doanh nghiệp khởi nghiệp sáng tạo</h4><small>Tin THiHUB ·
+                      20/09/2026</small>
+                  </span></a>
+                <a class="nrow" href="tin-04.html"><span class="th ph-port"><span class="phm sm"></span></span><span>
+                    <h4>Thông cáo báo chí về hoạt động của Trung tâm</h4><small>Thông cáo báo chí · 18/09/2026</small>
+                  </span></a>
+              </div>
+              <a class="more" href="tin-tuc-tat-ca.html">Xem tất cả tin tức →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ▲ HẾT KHỐI 3 -->
+
+      <!-- ▼ KHỐI TRANG CHỦ 4: LỐI VÀO CÁC MẢNG · BẬT mặc định · ADMIN: câu tóm tắt mỗi thẻ (1–2 câu); liên kết cố định -->
+      <section class="s" id="loi-vao" style="padding-top:0">
+        <div class="container">
+          <div class="sh">
+            <div class="l"><span class="kicker">Tìm hiểu THiHUB</span>
+              <h2 class="sr">Trung tâm kết nối các chủ thể để cùng tạo ra kết quả</h2>
+            </div>
+          </div>
+          <div class="caps four">
+            <a class="cap" href="gioi-thieu.html"><span class="ic"><svg class="ico">
+                  <use href="#i-people" />
+                </svg></span>
+              <h3>Về THiHUB</h3>
+              <p>Trung tâm giữ vai đầu mối kết nối, để mỗi chủ thể phát huy đúng thế mạnh và cùng tạo ra kết quả.</p>
+              <span class="go">Giới thiệu Trung tâm →</span>
+            </a>
+            <a class="cap" href="truc-cot-loi.html"><span class="ic"><svg class="ico">
+                  <use href="#i-support" />
+                </svg></span>
+              <h3>Dịch vụ</h3>
+              <p>Bốn trục cốt lõi và các dịch vụ tư vấn, nghiên cứu, ươm tạo, chuyển đổi số, đào tạo; tiếp nhận và giải
+                quyết bài toán của tỉnh.</p><span class="go">Bốn trục cốt lõi →</span>
+            </a>
+            <a class="cap" href="nen-tang-so.html"><span class="ic"><svg class="ico">
+                  <use href="#i-chip" />
+                </svg></span>
+              <h3>Sản phẩm</h3>
+              <p>Nền tảng số, phần mềm ứng dụng và giải pháp công nghệ theo yêu cầu cho cơ quan nhà nước, doanh nghiệp,
+                nhà trường, bệnh viện.</p><span class="go">Xem sản phẩm →</span>
+            </a>
+            <a class="cap" href="mo-hinh-lien-ket.html"><span class="ic"><svg class="ico">
+                  <use href="#i-globe" />
+                </svg></span>
+              <h3>Hệ sinh thái</h3>
+              <p>Liên kết cơ quan nhà nước, doanh nghiệp, viện, trường, nhà đầu tư, chuyên gia và các đối tác trong
+                nước, quốc tế.</p><span class="go">Mô hình liên kết →</span>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- ▲ HẾT KHỐI 4 -->
+
+      <!-- ▼ KHỐI TRANG CHỦ 4B: SẢN PHẨM TIÊU BIỂU · BẬT mặc định · ADMIN: chọn tối đa 6 nền tảng (đánh dấu "tiêu biểu" trong catalog) -->
+      <section class="s" id="san-pham" style="padding-top:0">
+        <div class="container">
+          <div class="sh">
+            <div class="l"><span class="kicker">Sản phẩm tiêu biểu</span>
+              <h2 class="sr">Phần mềm và nền tảng số của THiHUB</h2>
+            </div><a class="more" href="nen-tang-so.html">Tất cả sản phẩm →</a>
+          </div>
+          <div class="pcards"><a class="pcard" href="pm-63.html" data-cat="phan-mem-thihub-phat-trien" data-nt=""><span
+                class="pthumb " style="background:#F7F4EB"><img src="assets/img/sp-xvp.png" alt="Logo XVP"
+                  loading="lazy"></span><span class="pn">Phần mềm THiHUB phát triển</span>
+              <h3>XVP — Bộ phần mềm văn phòng tiếng Việt (Xvb · XO)</h3>
+              <p>Giúp cán bộ, nhân viên văn phòng soạn công văn, báo cáo và xử lý số liệu ngay trong giao diện tiếng
+                Việt.</p><span class="go">Xem chi tiết →</span>
+            </a><a class="pcard" href="pm-64.html" data-cat="phan-mem-thihub-phat-trien" data-nt=""><span
+                class="pthumb " style="background:#0A0D14"><img src="assets/img/sp-xcad.png" alt="Logo XCAD"
+                  loading="lazy"></span><span class="pn">Phần mềm THiHUB phát triển</span>
+              <h3>XCAD — Phần mềm CAD 2D thuần Việt</h3>
+              <p>Giúp kỹ sư và đơn vị thiết kế vẽ, chỉnh sửa, chú thích và in bản vẽ 2D với bản quyền hợp lệ.</p><span
+                class="go">Xem chi tiết →</span>
+            </a><a class="pcard" href="pm-65.html" data-cat="phan-mem-thihub-phat-trien" data-nt=""><span
+                class="pthumb " style="background:#17376A"><img src="assets/img/sp-dnso.png" alt="Logo DNSO"
+                  loading="lazy"></span><span class="pn">Phần mềm THiHUB phát triển</span>
+              <h3>DNSO — Số hóa điều hành doanh nghiệp</h3>
+              <p>Giúp lãnh đạo giao việc, duyệt và ký số từ xa; nhân viên biết việc, biết hạn; văn thư bớt giấy tờ.</p>
+              <span class="go">Xem chi tiết →</span>
+            </a><a class="pcard" href="pm-66.html" data-cat="phan-mem-thihub-phat-trien" data-nt=""><span
+                class="pthumb " style="background:#13213C"><img src="assets/img/sp-dtns.png" alt="Logo DTNS"
+                  loading="lazy"></span><span class="pn">Phần mềm THiHUB phát triển</span>
+              <h3>DTNS — Đào tạo nội bộ có AI</h3>
+              <p>Giúp bộ phận nhân sự biến tài liệu có sẵn thành bài giảng, bài kiểm tra; nhân viên mới học đúng lộ
+                trình.</p><span class="go">Xem chi tiết →</span>
+            </a><a class="pcard" href="nt-01.html"><span class="pthumb "
+                style="background:linear-gradient(152deg,#2563EB,#1E3A8A)"><i class="pt-c"></i><svg viewBox="0 0 24 24"
+                  aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M9 4h6v3H9z M7 5H5v15h14V5h-2 M9 13l2 2 4-4" />
+                </svg><b class="pt-n">01</b></span><span class="pn">Nền tảng · 11 ứng dụng</span>
+              <h3>Doanh nghiệp số</h3>
+              <p>Số hóa toàn bộ hoạt động quản trị và vận hành doanh nghiệp từ điều hành, tài chính, kho vận đến bán
+                hàng và nhân sự trên một nền tảng. Giúp doanh nghiệp phối hợp hiệu quả các nguồn lực, kiểm soát chi phí,
+                phát triển doanh thu và nâng cao hiệu quả hoạt động sản xuất kinh doanh với sự hỗ trợ của trí tuệ nhân
+                tạo và dữ liệu vận hành.</p><span class="go">Xem chi tiết →</span>
+            </a><a class="pcard" href="nt-02.html"><span class="pthumb "
+                style="background:linear-gradient(119deg,#7C3AED,#4C1D95)"><i class="pt-c"></i><svg viewBox="0 0 24 24"
+                  aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M3 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H3z M21 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z" />
+                </svg><b class="pt-n">02</b></span><span class="pn">Nền tảng · 14 ứng dụng</span>
+              <h3>Trường học số</h3>
+              <p>Số hóa toàn bộ hoạt động quản lý nhà trường, đồng thời kết nối thông tin giữa nhà trường, giáo viên,
+                phụ huynh, học sinh và cơ quan quản lý giáo dục. Giúp nhà trường vận hành hiệu quả, phụ huynh đồng hành
+                sát hơn với việc học của con, học sinh được hỗ trợ kịp thời và cơ quan quản lý nắm bắt tình hình để chỉ
+                đạo, hỗ trợ hoạt động giáo dục trên địa bàn.</p><span class="go">Xem chi tiết →</span>
+            </a></div>
+        </div>
+      </section>
+      <!-- ▲ HẾT KHỐI 4B -->
+
+      
+
+      <!-- ▼ KHỐI TRANG CHỦ 6: DẢI KÊU GỌI · BẬT mặc định · ADMIN: tiêu đề, câu dẫn -->
+      <section id="ket-noi">
+        <div class="container">
+          <div class="band">
+            <div>
+              <h2>Có bài toán cần lời giải?</h2>
+              <p>Những bài toán phát triển lớn cần được giải quyết bằng sự kết nối giữa Nhà nước, Nhà trường, Nhà khoa
+                học, Doanh nghiệp và Thị trường.</p>
+            </div>
+            <a class="cta" href="gui-bai-toan.html">Gửi bài toán cho Trung tâm →</a>
+          </div>
+        </div>
+      </section>
+      <!-- ▲ HẾT KHỐI 6 -->
+    </main>
+
+    <!-- ▼ DÙNG CHUNG: FOOTER · bản gốc: partials/footer.html — dev include, không sửa tay ở đây -->
+    <footer class="f">
+      <div class="container">
+        <div class="fband"><span class="lk on-dark"><img class="lg-d" src="assets/img/logo-nen-toi.png"
+              alt="THiHUB"><span class="rule"></span><span class="tx"><span class="eyebrow">Công ty Cổ phần</span><span
+                class="name"><span class="nb">Trung tâm Đổi mới sáng tạo</span> <span class="nb">tỉnh Thanh
+                  Hóa</span></span><span class="en">Thanh Hoa Innovation Hub · THiHUB</span></span>
+            <!-- ADMIN: địa chỉ và kênh liên hệ -->
+            <span class="addr"><span>561–565 Quang Trung, phường Hạc Thành, tỉnh Thanh Hóa 40143, Việt Nam · Mã số doanh
+                nghiệp: 2803242539</span><span>Điện thoại: <a href="tel:0981997066">0981.997.066</a> · Thư điện tử: <a
+                  href="mailto:thihub@dmst.vn">thihub@dmst.vn</a></span></span></span>
+          <!-- ADMIN: 2 ô mã QR; liên kết khai báo ở SOCIAL (script 036), đổi liên kết thì tạo lại ảnh QR -->
+          <ul class="qrs" aria-label="Kênh mạng xã hội">
+            <li><a href="https://www.facebook.com/thihubthanhhoa" target="_blank" rel="noopener"><img
+                  src="assets/img/qr-facebook.svg" alt="Mã QR Facebook Fanpage của THiHUB" width="112" height="112"
+                  loading="lazy"><span>Facebook Fanpage</span></a></li>
+            <li><a href="https://zalo.me/0981997066" target="_blank" rel="noopener"><img src="assets/img/qr-zalo.svg"
+                  alt="Mã QR Zalo OA của THiHUB" width="112" height="112" loading="lazy"><span>Zalo OA</span></a></li>
+          </ul>
+        </div>
+        <div class="bot"><span>© 2026 · Bản quyền thuộc về THiHUB</span><span><a href="chinh-sach-bao-mat.html">Chính
+              sách bảo mật</a> · <a href="dieu-khoan-su-dung.html">Điều khoản sử dụng</a></span><span>Kết nối – Điều
+            phối – Kiến tạo</span></div>
+      </div>
+    </footer>
+    <!-- ▲ HẾT DÙNG CHUNG: FOOTER -->
+    <!-- ▼ DÙNG CHUNG: TO-TOP · bản gốc: partials/to-top.html — dev include, không sửa tay ở đây -->
+    <a class="totop" id="totop" href="#main" aria-label="Về đầu trang" title="Về đầu trang"><svg class="ico"
+        aria-hidden="true">
+        <use href="#i-up" />
+      </svg></a>
+    <!-- ▲ HẾT DÙNG CHUNG: TO-TOP -->
   </div>
-</div></section>
-<!-- ▲ HẾT KHỐI 3 -->
 
-<!-- ▼ KHỐI TRANG CHỦ 4: LỐI VÀO CÁC MẢNG · BẬT mặc định · ADMIN: câu tóm tắt mỗi thẻ (1–2 câu); liên kết cố định -->
-<section class="s" id="loi-vao" style="padding-top:0"><div class="container">
-  <div class="sh"><div class="l"><span class="kicker">Tìm hiểu THiHUB</span><h2 class="sr">Trung tâm kết nối các chủ thể để cùng tạo ra kết quả</h2></div></div>
-  <div class="caps four">
-    <a class="cap" href="gioi-thieu.html"><span class="ic"><svg class="ico"><use href="#i-people"/></svg></span><h3>Về THiHUB</h3><p>Trung tâm giữ vai đầu mối kết nối, để mỗi chủ thể phát huy đúng thế mạnh và cùng tạo ra kết quả.</p><span class="go">Giới thiệu Trung tâm →</span></a>
-    <a class="cap" href="truc-cot-loi.html"><span class="ic"><svg class="ico"><use href="#i-support"/></svg></span><h3>Dịch vụ</h3><p>Bốn trục cốt lõi và các dịch vụ tư vấn, nghiên cứu, ươm tạo, chuyển đổi số, đào tạo; tiếp nhận và giải quyết bài toán của tỉnh.</p><span class="go">Bốn trục cốt lõi →</span></a>
-    <a class="cap" href="nen-tang-so.html"><span class="ic"><svg class="ico"><use href="#i-chip"/></svg></span><h3>Sản phẩm</h3><p>Nền tảng số, phần mềm ứng dụng và giải pháp công nghệ theo yêu cầu cho cơ quan nhà nước, doanh nghiệp, nhà trường, bệnh viện.</p><span class="go">Xem sản phẩm →</span></a>
-    <a class="cap" href="mo-hinh-lien-ket.html"><span class="ic"><svg class="ico"><use href="#i-globe"/></svg></span><h3>Hệ sinh thái</h3><p>Liên kết cơ quan nhà nước, doanh nghiệp, viện, trường, nhà đầu tư, chuyên gia và các đối tác trong nước, quốc tế.</p><span class="go">Mô hình liên kết →</span></a>
-  </div>
-</div></section>
-<!-- ▲ HẾT KHỐI 4 -->
+      
 
-<!-- ▼ KHỐI TRANG CHỦ 4B: SẢN PHẨM TIÊU BIỂU · BẬT mặc định · ADMIN: chọn tối đa 6 nền tảng (đánh dấu "tiêu biểu" trong catalog) -->
-<section class="s" id="san-pham" style="padding-top:0"><div class="container">
-  <div class="sh"><div class="l"><span class="kicker">Sản phẩm tiêu biểu</span><h2 class="sr">Phần mềm và nền tảng số của THiHUB</h2></div><a class="more" href="nen-tang-so.html">Tất cả sản phẩm →</a></div>
-  <div class="pcards"><a class="pcard" href="pm-63.html" data-cat="phan-mem-thihub-phat-trien" data-nt=""><span class="pthumb " style="background:#F7F4EB"><img src="assets/img/sp-xvp.png" alt="Logo XVP" loading="lazy"></span><span class="pn">Phần mềm THiHUB phát triển</span><h3>XVP — Bộ phần mềm văn phòng tiếng Việt (Xvb · XO)</h3><p>Giúp cán bộ, nhân viên văn phòng soạn công văn, báo cáo và xử lý số liệu ngay trong giao diện tiếng Việt.</p><span class="go">Xem chi tiết →</span></a><a class="pcard" href="pm-64.html" data-cat="phan-mem-thihub-phat-trien" data-nt=""><span class="pthumb " style="background:#0A0D14"><img src="assets/img/sp-xcad.png" alt="Logo XCAD" loading="lazy"></span><span class="pn">Phần mềm THiHUB phát triển</span><h3>XCAD — Phần mềm CAD 2D thuần Việt</h3><p>Giúp kỹ sư và đơn vị thiết kế vẽ, chỉnh sửa, chú thích và in bản vẽ 2D với bản quyền hợp lệ.</p><span class="go">Xem chi tiết →</span></a><a class="pcard" href="pm-65.html" data-cat="phan-mem-thihub-phat-trien" data-nt=""><span class="pthumb " style="background:#17376A"><img src="assets/img/sp-dnso.png" alt="Logo DNSO" loading="lazy"></span><span class="pn">Phần mềm THiHUB phát triển</span><h3>DNSO — Số hóa điều hành doanh nghiệp</h3><p>Giúp lãnh đạo giao việc, duyệt và ký số từ xa; nhân viên biết việc, biết hạn; văn thư bớt giấy tờ.</p><span class="go">Xem chi tiết →</span></a><a class="pcard" href="pm-66.html" data-cat="phan-mem-thihub-phat-trien" data-nt=""><span class="pthumb " style="background:#13213C"><img src="assets/img/sp-dtns.png" alt="Logo DTNS" loading="lazy"></span><span class="pn">Phần mềm THiHUB phát triển</span><h3>DTNS — Đào tạo nội bộ có AI</h3><p>Giúp bộ phận nhân sự biến tài liệu có sẵn thành bài giảng, bài kiểm tra; nhân viên mới học đúng lộ trình.</p><span class="go">Xem chi tiết →</span></a><a class="pcard" href="nt-01.html"><span class="pthumb " style="background:linear-gradient(152deg,#2563EB,#1E3A8A)"><i class="pt-c"></i><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6v3H9z M7 5H5v15h14V5h-2 M9 13l2 2 4-4"/></svg><b class="pt-n">01</b></span><span class="pn">Nền tảng · 11 ứng dụng</span><h3>Doanh nghiệp số</h3><p>Số hóa toàn bộ hoạt động quản trị và vận hành doanh nghiệp từ điều hành, tài chính, kho vận đến bán hàng và nhân sự trên một nền tảng. Giúp doanh nghiệp phối hợp hiệu quả các nguồn lực, kiểm soát chi phí, phát triển doanh thu và nâng cao hiệu quả hoạt động sản xuất kinh doanh với sự hỗ trợ của trí tuệ nhân tạo và dữ liệu vận hành.</p><span class="go">Xem chi tiết →</span></a><a class="pcard" href="nt-02.html"><span class="pthumb " style="background:linear-gradient(119deg,#7C3AED,#4C1D95)"><i class="pt-c"></i><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H3z M21 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z"/></svg><b class="pt-n">02</b></span><span class="pn">Nền tảng · 14 ứng dụng</span><h3>Trường học số</h3><p>Số hóa toàn bộ hoạt động quản lý nhà trường, đồng thời kết nối thông tin giữa nhà trường, giáo viên, phụ huynh, học sinh và cơ quan quản lý giáo dục. Giúp nhà trường vận hành hiệu quả, phụ huynh đồng hành sát hơn với việc học của con, học sinh được hỗ trợ kịp thời và cơ quan quản lý nắm bắt tình hình để chỉ đạo, hỗ trợ hoạt động giáo dục trên địa bàn.</p><span class="go">Xem chi tiết →</span></a></div>
-</div></section>
-<!-- ▲ HẾT KHỐI 4B -->
-
-<!-- ▼ KHỐI TRANG CHỦ 5: ĐỐI TÁC VÀ MẠNG LƯỚI · BẬT mặc định · ADMIN: cùng dữ liệu với trang Đối tác và hợp tác quốc tế (tên, logo) -->
-<section class="s" id="doi-tac" style="padding-top:0"><div class="container">
-  <div class="sh"><div class="l"><span class="kicker">Đối tác và mạng lưới</span><h2 class="sr">Cùng kiến tạo hệ sinh thái</h2></div><a class="more" href="doi-tac.html">Mạng lưới đối tác →</a></div>
-</div>
-  <div class="marquee" aria-label="Đối tác và mạng lưới của THiHUB"><div class="row">
-    <div class="plogo">UBND tỉnh Thanh Hóa</div><div class="plogo">Sở Khoa học và Công nghệ tỉnh Thanh Hóa</div><div class="plogo">Trường Đại học Hồng Đức</div><div class="plogo">Công ty Cổ phần Công Nông nghiệp Tiến Nông</div><div class="plogo">Công ty TNHH Minh Lộ</div><div class="plogo">Công ty Cổ phần Thương mại Công nghệ G8</div><div class="plogo">Hệ thống các ngân hàng</div>
-    <div class="plogo" aria-hidden="true">UBND tỉnh Thanh Hóa</div><div class="plogo" aria-hidden="true">Sở Khoa học và Công nghệ tỉnh Thanh Hóa</div><div class="plogo" aria-hidden="true">Trường Đại học Hồng Đức</div><div class="plogo" aria-hidden="true">Công ty Cổ phần Công Nông nghiệp Tiến Nông</div><div class="plogo" aria-hidden="true">Công ty TNHH Minh Lộ</div><div class="plogo" aria-hidden="true">Công ty Cổ phần Thương mại Công nghệ G8</div><div class="plogo" aria-hidden="true">Hệ thống các ngân hàng</div>
-  </div></div>
-  <div class="container"><p class="pfn">Mạng lưới đối tác đang được hình thành.</p></div>
-</section>
-<!-- ▲ HẾT KHỐI 5 -->
-
-<!-- ▼ KHỐI TRANG CHỦ 6: DẢI KÊU GỌI · BẬT mặc định · ADMIN: tiêu đề, câu dẫn -->
-<section id="ket-noi"><div class="container"><div class="band">
-  <div><h2>Có bài toán cần lời giải?</h2><p>Những bài toán phát triển lớn cần được giải quyết bằng sự kết nối giữa Nhà nước, Nhà trường, Nhà khoa học, Doanh nghiệp và Thị trường.</p></div>
-  <a class="cta" href="gui-bai-toan.html">Gửi bài toán cho Trung tâm →</a>
-</div></div></section>
-<!-- ▲ HẾT KHỐI 6 -->
-</main>
-
-<!-- ▼ DÙNG CHUNG: FOOTER · bản gốc: partials/footer.html — dev include, không sửa tay ở đây -->
-<footer class="f"><div class="container">
-  <div class="fband"><span class="lk on-dark"><img class="lg-d" src="assets/img/logo-nen-toi.png" alt="THiHUB"><span class="rule"></span><span class="tx"><span class="eyebrow">Công ty Cổ phần</span><span class="name"><span class="nb">Trung tâm Đổi mới sáng tạo</span> <span class="nb">tỉnh Thanh Hóa</span></span><span class="en">Thanh Hoa Innovation Hub · THiHUB</span></span>
-    <!-- ADMIN: địa chỉ và kênh liên hệ -->
-    <span class="addr"><span>561–565 Quang Trung, phường Hạc Thành, tỉnh Thanh Hóa 40143, Việt Nam · Mã số doanh nghiệp: 2803242539</span><span>Điện thoại: <a href="tel:0981997066">0981.997.066</a> · Thư điện tử: <a href="mailto:thihub@dmst.vn">thihub@dmst.vn</a></span></span></span>
-    <!-- ADMIN: 2 ô mã QR; liên kết khai báo ở SOCIAL (script 036), đổi liên kết thì tạo lại ảnh QR -->
-    <ul class="qrs" aria-label="Kênh mạng xã hội"><li><a href="https://www.facebook.com/thihubthanhhoa" target="_blank" rel="noopener"><img src="assets/img/qr-facebook.svg" alt="Mã QR Facebook Fanpage của THiHUB" width="112" height="112" loading="lazy"><span>Facebook Fanpage</span></a></li><li><a href="https://zalo.me/0981997066" target="_blank" rel="noopener"><img src="assets/img/qr-zalo.svg" alt="Mã QR Zalo OA của THiHUB" width="112" height="112" loading="lazy"><span>Zalo OA</span></a></li></ul></div>
-  <div class="bot"><span>© 2026 · Bản quyền thuộc về THiHUB</span><span><a href="chinh-sach-bao-mat.html">Chính sách bảo mật</a> · <a href="dieu-khoan-su-dung.html">Điều khoản sử dụng</a></span><span>Kết nối – Điều phối – Kiến tạo</span></div>
-</div></footer>
-<!-- ▲ HẾT DÙNG CHUNG: FOOTER -->
-<!-- ▼ DÙNG CHUNG: TO-TOP · bản gốc: partials/to-top.html — dev include, không sửa tay ở đây -->
-<a class="totop" id="totop" href="#main" aria-label="Về đầu trang" title="Về đầu trang"><svg class="ico" aria-hidden="true"><use href="#i-up"/></svg></a>
-<!-- ▲ HẾT DÙNG CHUNG: TO-TOP -->
-</div>
-
-<script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
+
 </html>
