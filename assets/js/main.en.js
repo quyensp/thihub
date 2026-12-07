@@ -10,6 +10,38 @@
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var site = document.getElementById('site');
 
+  /* Keep the Facebook and Zalo rail available throughout the English site. */
+  if (site && !site.querySelector('.social-rail')) {
+    var socialRail = document.createElement('nav');
+    socialRail.className = 'social-rail';
+    socialRail.setAttribute('aria-label', 'Connect with THiHUB');
+    var facebookLink = document.createElement('a');
+    facebookLink.className = 'social-rail-link social-facebook';
+    facebookLink.href = 'https://www.facebook.com/thihubthanhhoa';
+    facebookLink.target = '_blank';
+    facebookLink.rel = 'noopener';
+    facebookLink.setAttribute('aria-label', 'THiHUB on Facebook');
+    facebookLink.title = 'Facebook';
+    var facebookIcon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    facebookIcon.setAttribute('viewBox', '0 0 24 24');
+    facebookIcon.setAttribute('aria-hidden', 'true');
+    var facebookPath = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    facebookPath.setAttribute('d', 'M13.6 21v-8.2h2.8l.4-3.2h-3.2v-2c0-.9.3-1.6 1.6-1.6H17V3.1c-.8-.1-1.7-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3v2.4H7.5v3.2h2.8V21z');
+    facebookIcon.appendChild(facebookPath);
+    facebookLink.appendChild(facebookIcon);
+    var zaloLink = document.createElement('a');
+    zaloLink.className = 'social-rail-link social-zalo';
+    zaloLink.href = 'https://zalo.me/0981997066';
+    zaloLink.target = '_blank';
+    zaloLink.rel = 'noopener';
+    zaloLink.setAttribute('aria-label', 'Contact THiHUB on Zalo');
+    zaloLink.title = 'Zalo';
+    zaloLink.textContent = 'Zalo';
+    socialRail.appendChild(facebookLink);
+    socialRail.appendChild(zaloLink);
+    site.appendChild(socialRail);
+  }
+
   /* Repeat partner logos enough times to cover the viewport at any zoom level. */
   var partnerMarquee = document.querySelector('#doi-tac .marquee');
   if (partnerMarquee) {
