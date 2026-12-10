@@ -336,7 +336,12 @@
       each(chips, function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
       apply();
     }); });
-    if (q) q.addEventListener('input', apply);
+    if (q) {
+      q.setAttribute('aria-controls', list.id);
+      q.addEventListener('input', apply);
+      q.addEventListener('search', apply);
+      q.addEventListener('keydown', function(e){ if (e.key === 'Escape' && q.value) { q.value = ''; apply(); } });
+    }
     if (sel) sel.addEventListener('change', apply);
     if (from) from.addEventListener('change', apply);
     if (to) to.addEventListener('change', apply);
