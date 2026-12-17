@@ -10,6 +10,44 @@
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var site = document.getElementById('site');
 
+  /* Reveal homepage sections as they enter the viewport. */
+  if (site && document.body.classList.contains('home') && !reduce) {
+    var revealItems = document.querySelectorAll('.home main .new-metrics, .home main .new-manifesto, .home main .new-paths, .home main .new-ecosystem, .home main #doi-tac, .home main #san-pham, .home main .new-news, .home main .home-notices, .home main .home-events, .home main #ket-noi');
+    if ('IntersectionObserver' in window && revealItems.length) {
+      document.body.classList.add('reveal-ready');
+      revealItems.forEach(function(item, index){
+        item.setAttribute('data-reveal','');
+        item.style.setProperty('--reveal-delay', (index % 3) * 90 + 'ms');
+      });
+      var revealObserver = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        });
+      }, {threshold:0.12, rootMargin:'0px 0px -36px 0px'});
+      revealItems.forEach(function(item){ revealObserver.observe(item); });
+    }
+  }
+
+  if (site && document.body.classList.contains('subpage') && !reduce && 'IntersectionObserver' in window) {
+    var pageSections = document.querySelectorAll('.subpage main > .ph, .subpage main > .pg');
+    if (pageSections.length) {
+      document.body.classList.add('page-reveal-ready');
+      var pageRevealObserver = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('page-visible');
+          pageRevealObserver.unobserve(entry.target);
+        });
+      }, {threshold:0.06, rootMargin:'0px 0px -28px 0px'});
+      pageSections.forEach(function(section, index){
+        section.style.setProperty('--page-reveal-delay', Math.min(index, 2) * 70 + 'ms');
+        pageRevealObserver.observe(section);
+      });
+    }
+  }
+
   /* Keep the Facebook and Zalo rail available throughout the Vietnamese site. */
   if (site && !site.querySelector('.social-rail')) {
     var socialRail = document.createElement('nav');

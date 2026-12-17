@@ -1,0 +1,138 @@
+﻿header .theme-switch {
+  display:inline-grid;place-items:center;flex:none;width:40px;height:40px;
+  border-radius:50%;padding:0;cursor:pointer;background:#e6f2f6;
+  color:#123853;border:1px solid #bacee0;transition:background .18s;
+}
+header .theme-switch:hover{background:#c5e7ef}
+header .theme-switch:focus-visible{outline:3px solid #ed9326;outline-offset:2px}
+html[data-mode=day] .theme-switch .sun,html[data-mode=night] .theme-switch .moon{display:none}
+header.top .top-in{gap:12px}
+header.top .brand{margin-right:auto;min-width:0}
+header.top .burger{order:3;flex:none}
+@media(max-width:1350px){header.top .menu>li>button{padding-inline:6px;font-size:14px}}
+@media(max-width:600px){header.top .top-in{gap:6px}header.top .brand span{display:none}header .theme-switch{width:36px;height:36px}}
+html[data-mode=night] {
+  color-scheme:dark;
+  --surface:#101f33;--raised:#192e46;--text:#eaf3fc;--soft:#b4c8dc;--link:#74e0e6;--edge:#37506a;
+  --bg:#091423;--bg2:var(--surface);--ink:var(--text);--head:var(--text);
+  --muted:var(--soft);--accent-text:var(--link);--glass-line:var(--edge);
+  --navy-ink:var(--text);--tint:var(--raised);--line:var(--edge);
+  --page-ink:var(--text);--page-title:var(--text);--page-link:var(--link);--page-muted:var(--soft);
+  --page-edge:var(--edge);--page-card:var(--surface);--page-canvas:var(--bg);--page-tint:var(--raised);
+  --dl-bg:var(--bg);--dl-ink:var(--text);--dl-panel:var(--surface);--dl-muted:var(--soft);--dl-line:var(--edge);
+  background:#091423;
+}
+html[data-mode=night] body{background:#091423!important;color:var(--text)}
+html[data-mode=night] header .theme-switch{color:#ffdb80;background:#213751;border-color:#49617a}
+html[data-mode=night] header .theme-switch:hover{background:#324d68}
+html[data-mode=night] header:is(.top,.h),
+html[data-mode=night] header :is(.sub,.dd,.panel,.menu){background-color:#101f33;color:var(--text);border-color:var(--edge)}
+html[data-mode=night] header :is(.brand,.menu>li>button,.sub a,.ic,.btn-o,.nt,.burger,.dd a){color:var(--text)}
+html[data-mode=night] header :is(.sub a:hover,.dd a:hover,.btn-o:hover){background:var(--raised);color:var(--link)}
+html[data-mode=night] header :is(.brand,.lk) img{background:white;border-radius:6px;padding:3px}
+html[data-mode=night] main#noi-dung :is(.cap,.day,.net a,.sc li,.node a,.card,.part,.par,.news,.nc3,.vis,.tabs button,.ax [role=tab]:not([aria-selected=true])){background-color:var(--surface);border-color:var(--edge);color:var(--text)}
+html[data-mode=night] main#noi-dung :is(h1,h2,h3,h4,strong,p,.brand,.nc3 time,.row-t h3){color:var(--text)}
+html[data-mode=night] main#noi-dung :is(.mos li,.logos li,.core,.badge){background:white;color:#12233f}
+html[data-mode=night] main#noi-dung :is(.mos li,.logos li,.core,.badge) :is(p,strong,h3){color:#12233f}
+html[data-mode=night] main#noi-dung :is(.btn.o,.btn-o,.eyebrow,.tabs button,.day,.row-t h3){color:var(--link);border-color:var(--link)}
+html[data-mode=night] #main {
+  --accent:#62d6dc;--page-accent:#08747e;--dl-accent:#6ad9df;
+  color:var(--text);background:var(--bg);
+}
+html[data-mode=night] #main :is(.subpage-content,.subpage-article,.pg,.prose,.news-archive,.news-feed,.news-entry-body){background:transparent;color:var(--text)}
+html[data-mode=night] #main :is(.chapter,.opening.facts,.facts,.fact,.cinfo,.ci,.filters,.doc,.ncard,.ncard .b,.ev,.zone,.fnd,.cof,.org-leader-card,.org-management-department,.pcard,.news-topic-bar,.news-topic-section,.news-front-main,.news-front-briefs,.news-front-side>a,.news-entry,.news-archive-aside,.news-aside-block,.e404,.pager,blockquote,table,td,fieldset,.nextp){
+  background:var(--surface);color:var(--text);border-color:var(--edge);box-shadow:none
+}
+html[data-mode=night] #main .chapter{background:transparent}
+html[data-mode=night] #main[data-brand=SIHUB] .chapter{background:var(--surface)}
+html[data-mode=night] #main .form{background-color:var(--surface);color:var(--text)}
+html[data-mode=night] #main :is(input,textarea,select,th,.tagchip,.fchip,.news-topic-bar a,.news-topic-section-head>a){background:var(--raised);border-color:#516b85;color:var(--text)}
+html[data-mode=night] #main :is(h2,h3,h4,p,legend,label,strong,b,.lead,.fact,.news-front-main-copy,.news-front-brief-copy,.news-entry-body strong,.chapter>h2,.doc b,.leader-role){color:var(--text)}
+html[data-mode=night] #main :is(.meta,small,.news-entry-excerpt,.news-front-date,.news-entry-meta,time,.leader-org,.ameta,.fcount,input::placeholder){color:var(--soft)}
+html[data-mode=night] #main a:not(.cta,.btn,.btn-line,.switch,.route a,.fchip,.tagchip){color:var(--link)}
+html[data-mode=night] #main :is(.news-topic-bar a.is-current,.fchip[aria-pressed=true],.switch:hover,.switch[aria-pressed=true],.tagchip:hover,.news-topic-bar a:hover){background:#08747e;color:white}
+html[data-mode=night] #main :is(.pcard-logo,.pcard-qr,.plogo,.pcard-wordmark){background:white;color:#12233f}
+html[data-mode=night] #main .pcard-wordmark strong{color:#12233f}
+html[data-mode=night] #main .err{color:#ffadb3}
+html[data-mode=night] #main input::placeholder{color:#adc1d6}
+html[data-mode=night] #main :focus-visible{outline:3px solid #ffdb80;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){header .theme-switch{transition:none}}
+html[data-mode=night] main :is(.pc,.cap,.nc3 time,.pcard-url,.go,.kind,.st-pill,.st-pill.off),
+html[data-mode=night] #main .st-pill {
+  background:#203d54;color:#e2f9ff;border-color:#4e7187;
+}
+html[data-mode=night] main :is(.pc,.cap) :is(h3,p,span),
+html[data-mode=night] main#noi-dung .nc3 time{color:#eaf3fc}
+html[data-mode=night] main .badge small,
+html[data-mode=night] main .pcard-wordmark small,
+html[data-mode=night] #main .pcard-wordmark small{color:#153350;background:white}
+html[data-mode=night] main a.cta,
+html[data-mode=night] #main .cinfo a.btn-line,
+html[data-mode=night] #main[data-brand] .intro-copy .news-topic-bar a{background:#126470;color:white}
+html[data-mode=night] #main[data-brand] .intro-copy .news-topic-bar a:is(:hover,.is-current){background:#9be9ef;color:#092036}
+html[data-mode=night] main#noi-dung .pc,
+html[data-mode=night] main#noi-dung .pc :is(h3,p,span),
+html[data-mode=night] #main .pcards .pcard .go,
+html[data-mode=night] #site main a.cta{background-color:#154760!important;color:#fff!important}
+/* Night surfaces and editorial navigation */
+html[data-mode=night] {
+  --bg:#102035;
+  --surface:#192e46;
+  --raised:#233e58;
+  --edge:#395570;
+}
+html[data-mode=night] body:not(.home){background:var(--bg)!important}
+html[data-mode=night] #main .subpage-heading {
+  background:radial-gradient(ellipse at 85% 0%,#218d99,transparent 60%),linear-gradient(120deg,#224474,#186479);
+}
+html[data-mode=night] #main[data-brand=SIHUB] .subpage-heading {
+  background:linear-gradient(115deg,#163e69e8,#125c74ce 55%,#127d829c),url(../img/anh-khong-gian.jpg) center/cover;
+}
+html[data-mode=night] #main[data-brand=VDC] .subpage-heading {
+  background:linear-gradient(110deg,#1d395c,#235a85 60%,#167c87);
+  border-bottom:2px solid #60ccda;
+}
+html[data-mode=night] #main .event-banner{background-color:#235578}
+html[data-mode=night] :is(.hero h1,.hero p,.intro-copy h1){text-shadow:0 2px 14px #08244099}
+html[data-mode=night] #main .intro-copy :is(.jump,.page-crumb) a{color:#e1fbff}
+html[data-mode=night] #main :is(.news-front-main-img,.news-front-brief-img,.news-front-side-img,.news-entry-img,.ncard .img,.prose figure,.opening:has(img)){
+  border-radius:14px;overflow:hidden;box-shadow:inset 0 0 0 1px #ffffff1c;
+}
+html[data-mode=night] #main :is(.news-front-main,.news-front-side>a,.news-entry,.ncard){border-radius:16px;overflow:hidden}
+html[data-mode=night] #main .news-topic-stories .news-entry-body{padding:4px 16px 18px}
+html[data-mode=night] #main[data-brand] .news-topic-bar {
+  display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;
+  border:0;background:none;box-shadow:none;padding:0;margin:0 0 28px;
+  overflow:visible;white-space:normal;
+}
+html[data-mode=night] #main[data-brand] .intro-copy .news-topic-bar{margin:24px 0 0}
+html[data-mode=night] #main[data-brand] .news-topic-bar a,
+html[data-mode=night] #main[data-brand] .intro-copy .news-topic-bar a {
+  display:inline-flex;align-items:center;justify-content:center;min-height:42px;
+  padding:9px 16px;border:0;border-radius:999px;background:transparent;
+  box-shadow:none;color:#d0e1f0;font-size:15px;font-weight:600;line-height:1.4;
+  text-decoration:none;transition:background-color .18s,color .18s;
+}
+html[data-mode=night] #main[data-brand] .intro-copy .news-topic-bar a{color:white;background:#102b4966}
+html[data-mode=night] #main[data-brand] .news-topic-bar a:hover{background:#365774;color:white}
+html[data-mode=night] #main[data-brand] .news-topic-bar a:is(.is-current,[aria-current=page]),
+html[data-mode=night] #main[data-brand] .intro-copy .news-topic-bar a:is(.is-current,[aria-current=page]){
+  color:#0a3041;background:#90e1e5;box-shadow:none;
+}
+@media(max-width:600px){
+  html[data-mode=night] #main[data-brand] .news-topic-bar{gap:5px;margin-bottom:20px}
+  html[data-mode=night] #main[data-brand] .news-topic-bar a{font-size:14px;padding:8px 11px}
+}
+html[data-mode=night] main#noi-dung .hero::after{background:linear-gradient(180deg,#15416a88,#163c69b8 46%,#0d7279a6)}
+html[data-mode=night] #main .ph-city{--photo:url(../img/anh-thanh-pho.jpg)}
+html[data-mode=night] #main .ph-port{--photo:url(../img/anh-cang-bien.jpg)}
+html[data-mode=night] #main .ph-space{--photo:url(../img/anh-khong-gian.jpg)}
+html[data-mode=night] #main .ph-field{--photo:url(../img/anh-canh-dong.jpg)}
+html[data-mode=night] #main :is(.ph-city,.ph-port,.ph-space,.ph-field){
+  background-image:var(--photo)!important;background-position:center;background-size:cover;
+}
+html[data-mode=night] #main .news-front-main-copy{display:grid;gap:10px;padding:18px}
+html[data-mode=night] #main .news-front-briefs{padding:16px;border-radius:16px}
+html[data-mode=night] #main .intro-copy:only-child .news-topic-bar{justify-content:center;gap:6px}
+html[data-mode=night] #main[data-brand=SIHUB] .intro-copy .news-topic-bar a{padding-inline:12px}
+html[data-mode=night] main#noi-dung .hero h1 :is(b,em,span){color:#abf5ff}

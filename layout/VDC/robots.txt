@@ -1,0 +1,6 @@
+# DEV: đổi tên miền trong Sitemap theo site thật. Cho phép mọi trình thu thập, kể cả của công cụ AI.
+User-agent: *
+Allow: /
+Disallow: /style-guide.html
+
+Sitemap: https://dmst.vn/sitemap.xml
